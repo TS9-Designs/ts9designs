@@ -7,6 +7,8 @@ ALLOWED_ORIGINS = "https://www.ts9designs.com,https://ts9designs.com"
 NOTIFY_EMAIL = "info@ts9designs.com"
 FROM_EMAIL = "ts9designs <info@ts9designs.com>"
 ESTIMATE_CC_EMAIL = "nadif@ts9designs.com"
+# Sites whose Turnstile tokens are accepted (never localhost here).
+TURNSTILE_HOSTNAMES = "www.ts9designs.com,ts9designs.com"
 
 # Secret (never in this file): set with
 #   wrangler secret put RESEND_API_KEY

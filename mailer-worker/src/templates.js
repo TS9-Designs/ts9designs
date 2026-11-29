@@ -28,6 +28,12 @@ function escapeHtml(str) {
   }[c]));
 }
 
+// The address is typed by the visitor: encode it so it can't add markup or
+// extra mailto fields (?bcc=, &body=) to the button.
+function mailtoHref(email) {
+  return `mailto:${encodeURIComponent(String(email || "").trim()).replace(/%40/g, "@")}`;
+}
+
 function firstName(name) {
   return (name || "there").trim().split(/\s+/)[0];
 }
@@ -115,7 +121,7 @@ function messageBlock(message) {
 function ctaButton(href, label) {
   return `
     <div style="padding:24px 0 4px;text-align:center;">
-      <a href="${href}" style="display:inline-block;background:${BRAND.gold};color:${BRAND.dark};text-decoration:none;font-size:13px;font-weight:700;letter-spacing:0.02em;padding:14px 32px;border-radius:15px;">${escapeHtml(label)}</a>
+      <a href="${escapeHtml(href)}" style="display:inline-block;background:${BRAND.gold};color:${BRAND.dark};text-decoration:none;font-size:13px;font-weight:700;letter-spacing:0.02em;padding:14px 32px;border-radius:15px;">${escapeHtml(label)}</a>
     </div>`;
 }
 
@@ -149,7 +155,7 @@ export function renderLeadEmail(fields, sourcePage) {
       ["Budget", fields.budget]
     ]) +
     messageBlock(fields.message) +
-    ctaButton(`mailto:${fields.email}`, `Reply to ${escapeHtml(firstName(fields.name))}`);
+    ctaButton(mailtoHref(fields.email), `Reply to ${escapeHtml(firstName(fields.name))}`);
 
   return {
     subject: "New Contact Form Submission",
@@ -197,7 +203,7 @@ export function renderEstimateEmail(fields, sourcePage) {
       ["Timeline", fields.timeline],
       ["Estimate Range", (fields.estimateLow || fields.estimateHigh) ? `$${fields.estimateLow || "0"} - $${fields.estimateHigh || "0"}` : ""]
     ]) +
-    ctaButton(`mailto:${fields.email}`, `Reply to ${escapeHtml(firstName(fields.name))}`);
+    ctaButton(mailtoHref(fields.email), `Reply to ${escapeHtml(firstName(fields.name))}`);
 
   return {
     subject: "Permit-Ready Estimate Request",

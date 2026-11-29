@@ -30,6 +30,16 @@ Check all of these at once: [mailhardener.com/tools/bimi-validator](https://www.
 
 Client-side honeypot + minimum-fill-time checks are cosmetic — a non-browser client can bypass both. The real backstop is server-side: `RATE_LIMIT_KV` (Workers KV, 8 requests / 10 min / IP, see `src/index.js`). Don't deploy without this bound; without it, `fields.email` (attacker-controlled) becoming the confirmation email's recipient turns this into an open relay.
 
+### Turnstile
+
+Cloudflare Turnstile is checked in `passesTurnstile` (`src/index.js`) once the `TURNSTILE_SECRET` secret exists; until then it is off. The public site key is `TS9_TURNSTILE_SITEKEY` in `assets/js/mailer-config.js`. Turn it on in this order, or real visitors will be refused:
+
+1. Create a Managed widget for `ts9designs.com` (Cloudflare dashboard > Turnstile).
+2. Put the site key in `mailer-config.js`, bump its `?v=`, and publish the site.
+3. Deploy this Worker, then `npx wrangler secret put TURNSTILE_SECRET`.
+
+To turn it off: `npx wrangler secret delete TURNSTILE_SECRET`. With it on, the curl test below returns 403, because it has no token.
+
 ## Testing
 
 ```

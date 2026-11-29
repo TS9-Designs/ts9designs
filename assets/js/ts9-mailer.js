@@ -23,10 +23,13 @@ function TS9_sendMail(formType, fields, opts) {
   // Worker report the same event to Meta server-side (Conversions API).
   if (opts.meta) payload.meta = opts.meta;
 
-  return fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload)
+  return TS9_turnstileToken(formType).then(function (token) {
+    if (token) payload.turnstileToken = token;
+    return fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
   }).then(function (res) {
     if (!res.ok) {
       return res.json().catch(function () { return {}; }).then(function (data) {
@@ -36,5 +39,68 @@ function TS9_sendMail(formType, fields, opts) {
     return res.json().catch(function () { return { ok: true }; });
   });
 }
+
+// Turnstile: a fresh single-use token per send. The script loads when someone
+// first uses a form, and the check stays invisible unless Cloudflare wants a
+// click, in which case it appears at the bottom of the screen.
+var TS9_turnstileScript = null;
+
+function TS9_loadTurnstile() {
+  if (TS9_turnstileScript) return TS9_turnstileScript;
+  TS9_turnstileScript = new Promise(function (resolve, reject) {
+    var s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    s.async = true;
+    s.onload = function () { if (window.turnstile) resolve(window.turnstile); else fail(); };
+    s.onerror = fail;
+    // A later attempt starts over instead of reusing a failed load.
+    function fail() { TS9_turnstileScript = null; s.remove(); reject(new Error('Turnstile did not load')); }
+    document.head.appendChild(s);
+  });
+  return TS9_turnstileScript;
+}
+
+function TS9_turnstileToken(action) {
+  var sitekey = window.TS9_TURNSTILE_SITEKEY;
+  if (!sitekey) return Promise.resolve('');
+  var box = null, id = null, timer = null, over = false;
+  function cleanup() {
+    over = true;
+    clearTimeout(timer);
+    if (id !== null && window.turnstile) window.turnstile.remove(id);
+    if (box) box.remove();
+  }
+  return new Promise(function (resolve, reject) {
+    function wait(ms) { clearTimeout(timer); timer = setTimeout(function () { reject(new Error('Turnstile timed out')); }, ms); }
+    wait(20000);
+    TS9_loadTurnstile().then(function (turnstile) {
+      if (over) return; // loaded after we gave up
+      box = document.createElement('div');
+      box.style.cssText = 'position:fixed;left:0;right:0;bottom:24px;z-index:1100;display:flex;justify-content:center;pointer-events:none';
+      var slot = document.createElement('div');
+      slot.style.pointerEvents = 'auto';
+      box.appendChild(slot);
+      document.body.appendChild(box);
+      id = turnstile.render(slot, {
+        sitekey: sitekey,
+        action: action,
+        appearance: 'interaction-only',
+        theme: 'light',
+        callback: resolve,
+        'before-interactive-callback': function () { wait(120000); },
+        'error-callback': function (code) { reject(new Error('Turnstile error ' + code)); return true; },
+        'timeout-callback': function () { reject(new Error('Turnstile timed out')); }
+      });
+    }).catch(reject);
+  }).then(function (token) { cleanup(); return token; }, function (err) {
+    cleanup();
+    console.error(err);
+    throw new Error('The security check did not go through. Please try again, or email info@ts9designs.com.');
+  });
+}
+
+document.addEventListener('focusin', function (e) {
+  if (window.TS9_TURNSTILE_SITEKEY && e.target.closest && e.target.closest('form')) TS9_loadTurnstile().catch(function () {});
+});
 
 window.TS9_sendMail = TS9_sendMail;
