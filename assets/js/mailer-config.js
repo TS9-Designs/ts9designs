@@ -5,4 +5,4 @@ window.TS9_MAILER_ENDPOINT = "https://ts9designs-mailer.ts9designs.workers.dev/s
 
 // Cloudflare Turnstile site key (public). Empty = no check. The matching
 // secret lives only in the Worker (TURNSTILE_SECRET).
-window.TS9_TURNSTILE_SITEKEY = "";
+window.TS9_TURNSTILE_SITEKEY = "0x4AAAAAAGYJVU-757AnKfHz";
