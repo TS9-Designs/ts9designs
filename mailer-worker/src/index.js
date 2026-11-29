@@ -71,6 +71,11 @@ export default {
       return json({ error: "A valid email address is required." }, 400, origin);
     }
 
+    // Turnstile: enforced once the TURNSTILE_SECRET secret is set.
+    if (env.TURNSTILE_SECRET && !(await passesTurnstile(request, env, body.turnstileToken, formType))) {
+      return json({ error: "The security check did not go through. Please try again, or email info@ts9designs.com." }, 403, origin);
+    }
+
     let notify;
     let autoReply;
     switch (formType) {
@@ -238,6 +243,37 @@ async function sendMetaEvent(request, env, { formType, fields, email, sourcePage
   if (!res.ok) {
     const text = await res.text().catch(() => "");
     throw new Error(`Meta CAPI error ${res.status}: ${text}`);
+  }
+}
+
+const TURNSTILE_ACTIONS = ["newsletter", "contact", "estimate"];
+
+// Asks Cloudflare whether the visitor's token is real. Tokens work once, so
+// one solved check can't be reused for a burst of sends. Any doubt (no token,
+// Cloudflare unreachable, wrong form or site) counts as a failure.
+async function passesTurnstile(request, env, token, formType) {
+  const hostnames = (env.TURNSTILE_HOSTNAMES || "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (typeof token !== "string" || !token || token.length > 2048) return false;
+  if (!TURNSTILE_ACTIONS.includes(formType) || !hostnames.length) return false;
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      signal: AbortSignal.timeout(10_000),
+      body: new URLSearchParams({
+        secret: env.TURNSTILE_SECRET,
+        response: token,
+        remoteip: request.headers.get("CF-Connecting-IP") || ""
+      })
+    });
+    if (!res.ok) throw new Error(`siteverify ${res.status}`);
+    const result = await res.json();
+    const ok = result.success === true && result.action === formType && hostnames.includes(result.hostname);
+    if (!ok) console.log(`Turnstile rejected: ${formType} ${(result["error-codes"] || []).join(",")} action=${result.action} host=${result.hostname}`);
+    return ok;
+  } catch (err) {
+    console.error("Turnstile check failed:", err);
+    return false;
   }
 }
 
