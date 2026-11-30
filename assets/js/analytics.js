@@ -24,6 +24,9 @@
   var PIXEL_ID = '716800377403198';
   var MAILCHIMP_SRC = 'https://chimpstatic.com/mcjs-connected/js/users/917b146be904b4721308c650a/538b9484670cd508dfdf2b5de.js';
 
+  // How long after the page has loaded the measuring scripts start.
+  var AFTER_LOAD_MS = 2000;
+
   var EVENTS = {
     lead: { ga: 'generate_lead', meta: 'Lead' },
     newsletter: { ga: 'sign_up', metaCustom: 'NewsletterSignup' },
@@ -34,37 +37,93 @@
   var state = 'waiting'; // waiting | on | off
   var pending = [];
 
-  // Google's own snippet for this tag, loaded after consent.
-  function loadGoogleTag() {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
+  // Each tool has a small queue that exists right away, so nothing recorded
+  // before its script arrives is lost; the scripts themselves load later, one
+  // at a time (see start()). The loaders return the script element.
+  function addScript(src) {
     var s = document.createElement('script');
     s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GOOGLE_TAG_ID;
+    s.src = src;
     document.head.appendChild(s);
+    return s;
+  }
+
+  function queueGoogle() {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
   }
+  function loadGoogle() { return addScript('https://www.googletagmanager.com/gtm.js?id=' + GOOGLE_TAG_ID); }
 
-  function loadClarity() {
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, 'clarity', 'script', CLARITY_ID);
-  }
-
-  function loadMetaPixel() {
-    !function (f, b, e, v, n, t, s) {
-      if (f.fbq) return; n = f.fbq = function () {
-        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
-      };
-      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-      n.queue = []; t = b.createElement(e); t.async = !0;
-      t.src = v; s = b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t, s);
-    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  function queueMeta() {
+    if (window.fbq) return;
+    var n = window.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!window._fbq) window._fbq = n;
+    n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
     window.fbq('init', PIXEL_ID);
     window.fbq('track', 'PageView');
+  }
+  function loadMeta() { return addScript('https://connect.facebook.net/en_US/fbevents.js'); }
+
+  function queueClarity() {
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  }
+  function loadClarity() { return addScript('https://www.clarity.ms/tag/' + CLARITY_ID); }
+
+  // Mailchimp's connected-site script: shows the "Sitewide Email & SMS
+  // Capture" popup form and records page visits for subscribers.
+  function loadMailchimp() {
+    if (document.getElementById('mcjs')) return null;
+    var s = addScript(MAILCHIMP_SRC);
+    s.id = 'mcjs';
+    return s;
+  }
+
+  function whenIdle(fn) {
+    if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout: 2000 });
+    else setTimeout(fn, 200);
+  }
+
+  // Loads scripts one after another, each in an idle moment once the one
+  // before has loaded (or failed), so they never pile up on the page.
+  var line = [], busy = false;
+  function enqueue(loaders) { line = line.concat(loaders); next(); }
+  function next() {
+    if (busy || !line.length) return;
+    busy = true;
+    whenIdle(function () {
+      var s = null, done = false, load = line.shift();
+      function finish() { if (done) return; done = true; busy = false; next(); }
+      try { s = load(); } catch (e) {}
+      if (!s) { finish(); return; }
+      s.onload = s.onerror = finish;
+      setTimeout(finish, 5000);
+    });
+  }
+
+  // Google, Meta and Clarity start a moment after the page has finished, or
+  // at the visitor's first scroll, tap or key press if that comes sooner.
+  // Mailchimp waits for that first action.
+  function start() {
+    var begun = false, TOUCHES = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
+    function measure() {
+      if (begun) return;
+      begun = true;
+      enqueue([loadGoogle, loadMeta, loadClarity]);
+    }
+    function touched(e) {
+      // The page itself scrolling, not a carousel moving inside it.
+      if (e.type === 'scroll' && e.target !== document) return;
+      TOUCHES.forEach(function (t) { window.removeEventListener(t, touched, true); });
+      measure();
+      enqueue([loadMailchimp]);
+    }
+    TOUCHES.forEach(function (t) { window.addEventListener(t, touched, { capture: true, passive: true }); });
+    function afterLoad() { setTimeout(measure, AFTER_LOAD_MS); }
+    if (document.readyState === 'complete') afterLoad();
+    else window.addEventListener('load', afterLoad);
   }
 
   function send(name, params, eventId) {
@@ -95,24 +154,13 @@
       : String(Date.now()) + '-' + Math.random().toString(36).slice(2);
   }
 
-  // Mailchimp's connected-site script: shows the "Sitewide Email & SMS
-  // Capture" popup form and records page visits for subscribers.
-  function loadMailchimp() {
-    if (document.getElementById('mcjs')) return;
-    var s = document.createElement('script');
-    s.id = 'mcjs';
-    s.async = true;
-    s.src = MAILCHIMP_SRC;
-    document.head.appendChild(s);
-  }
-
   window.TS9_CONSENT.onDecision(function (granted) {
     if (!granted) { state = 'off'; pending = []; return; }
     state = 'on';
-    try { loadGoogleTag(); } catch (e) {}
-    try { loadClarity(); } catch (e) {}
-    try { loadMetaPixel(); } catch (e) {}
-    try { loadMailchimp(); } catch (e) {}
+    queueGoogle();
+    queueMeta();
+    queueClarity();
+    start();
     pending.forEach(function (p) { send(p[0], p[1], p[2]); });
     pending = [];
   });
