@@ -11,6 +11,7 @@ ts9designs is not an architecture firm and does not represent itself as providin
 - [Residential plans](https://www.ts9designs.com/residential.html): pre-designed and custom residential plan offerings.
 - [Permit-ready estimate calculator](https://www.ts9designs.com/permit-estimate.html): instant pricing-range estimate tool by project type, square footage, state, scope, and timeline.
 - [Case studies](https://www.ts9designs.com/case-studies/index.html): detailed project write-ups (MEP scope, challenges, outcomes) for real completed projects.
+- [Guide: how much permit drawings cost](https://www.ts9designs.com/guides/permit-drawing-cost.html): ts9designs price ranges by project type (restaurant build-out $4,900-$10,500 full set, $2,100-$3,500 MEP only; ground-up from $0.45/sq ft), single trades, and what moves a price up.
 - [Guide: restaurant build-out permit drawings](https://www.ts9designs.com/guides/restaurant-build-out-permit-drawings.html): the drawings most cities ask for when you build out or renovate a restaurant, and what each covers.
 - [Where we work: permit drawings in 17 states](https://www.ts9designs.com/permit-drawings/): the states ts9designs covers.
 - [Permit drawings in Florida](https://www.ts9designs.com/permit-drawings/florida.html): what we draw and what Florida reviewers check (Florida Building Code 8th Edition, wind design).
