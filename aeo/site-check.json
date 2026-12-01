@@ -1,0 +1,399 @@
+{
+  "domain": "ts9designs.com",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://www.ts9designs.com/",
+    "raw_html_text_chars": 8394,
+    "schema_types": [
+      "Answer",
+      "FAQPage",
+      "Offer",
+      "OfferCatalog",
+      "Organization",
+      "ProfessionalService",
+      "Question",
+      "Service",
+      "WebSite"
+    ],
+    "canonical": "https://www.ts9designs.com/"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/permit-estimate.html"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 60
+  },
+  "pricing_page": {
+    "url": "https://www.ts9designs.com/permit-estimate.html",
+    "status": 200,
+    "raw_html_text_chars": 3863,
+    "prices_in_raw_html": [
+      "$0",
+      "$0",
+      "$0",
+      "$0",
+      "$0",
+      "$0"
+    ]
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://www.ts9designs.com/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 45,
+    "urls_with_lastmod": 45,
+    "newest_lastmod": "2026-11-30",
+    "distinct_lastmod_dates": 5,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://ts9designs.com/",
+      "status": 200,
+      "text_chars": 8394,
+      "canonical": "https://www.ts9designs.com/",
+      "noindex": false
+    },
+    {
+      "url": "https://ts9designs.com/permit-estimate.html",
+      "status": 200,
+      "text_chars": 3863,
+      "canonical": "https://www.ts9designs.com/permit-estimate.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/",
+      "status": 200,
+      "text_chars": 1260,
+      "canonical": "https://www.ts9designs.com/guides/",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/adu-permit-drawings.html",
+      "status": 200,
+      "text_chars": 2881,
+      "canonical": "https://www.ts9designs.com/guides/adu-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/home-addition-permit-drawings.html",
+      "status": 200,
+      "text_chars": 3379,
+      "canonical": "https://www.ts9designs.com/guides/home-addition-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/duplex-multifamily-permit-drawings.html",
+      "status": 200,
+      "text_chars": 3819,
+      "canonical": "https://www.ts9designs.com/guides/duplex-multifamily-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/church-banquet-hall-permit-drawings.html",
+      "status": 200,
+      "text_chars": 4326,
+      "canonical": "https://www.ts9designs.com/guides/church-banquet-hall-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/restaurant-build-out-permit-drawings.html",
+      "status": 200,
+      "text_chars": 3256,
+      "canonical": "https://www.ts9designs.com/guides/restaurant-build-out-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/warehouse-industrial-permit-drawings.html",
+      "status": 200,
+      "text_chars": 3598,
+      "canonical": "https://www.ts9designs.com/guides/warehouse-industrial-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/guides/retail-salon-office-build-out-permit-drawings.html",
+      "status": 200,
+      "text_chars": 3752,
+      "canonical": "https://www.ts9designs.com/guides/retail-salon-office-build-out-permit-drawings.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/",
+      "status": 200,
+      "text_chars": 1453,
+      "canonical": "https://www.ts9designs.com/case-studies/",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/builders.html",
+      "status": 200,
+      "text_chars": 2301,
+      "canonical": "https://www.ts9designs.com/builders.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/residential.html",
+      "status": 200,
+      "text_chars": 2053,
+      "canonical": "https://www.ts9designs.com/residential.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/",
+      "status": 200,
+      "text_chars": 762,
+      "canonical": "https://www.ts9designs.com/permit-drawings/",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/privacypolicy.html",
+      "status": 200,
+      "text_chars": 7014,
+      "canonical": "https://www.ts9designs.com/privacypolicy.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/bishop-pond.html",
+      "status": 200,
+      "text_chars": 5272,
+      "canonical": "https://www.ts9designs.com/case-studies/bishop-pond.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/ohio.html",
+      "status": 200,
+      "text_chars": 1895,
+      "canonical": "https://www.ts9designs.com/permit-drawings/ohio.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/conmigo-cafe.html",
+      "status": 200,
+      "text_chars": 3911,
+      "canonical": "https://www.ts9designs.com/case-studies/conmigo-cafe.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/texas.html",
+      "status": 200,
+      "text_chars": 2384,
+      "canonical": "https://www.ts9designs.com/permit-drawings/texas.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/church-arizona.html",
+      "status": 200,
+      "text_chars": 9090,
+      "canonical": "https://www.ts9designs.com/case-studies/church-arizona.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/nevada.html",
+      "status": 200,
+      "text_chars": 2168,
+      "canonical": "https://www.ts9designs.com/permit-drawings/nevada.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/eyes-on-j-optometry.html",
+      "status": 200,
+      "text_chars": 3900,
+      "canonical": "https://www.ts9designs.com/case-studies/eyes-on-j-optometry.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/florida.html",
+      "status": 200,
+      "text_chars": 2257,
+      "canonical": "https://www.ts9designs.com/permit-drawings/florida.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/la-dolce-vita-dover.html",
+      "status": 200,
+      "text_chars": 4102,
+      "canonical": "https://www.ts9designs.com/case-studies/la-dolce-vita-dover.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/georgia.html",
+      "status": 200,
+      "text_chars": 1994,
+      "canonical": "https://www.ts9designs.com/permit-drawings/georgia.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/robey-street-daycare.html",
+      "status": 200,
+      "text_chars": 4344,
+      "canonical": "https://www.ts9designs.com/case-studies/robey-street-daycare.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/arizona.html",
+      "status": 200,
+      "text_chars": 2153,
+      "canonical": "https://www.ts9designs.com/permit-drawings/arizona.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/luccinos-pizza-tropicana.html",
+      "status": 200,
+      "text_chars": 3932,
+      "canonical": "https://www.ts9designs.com/case-studies/luccinos-pizza-tropicana.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/new-york.html",
+      "status": 200,
+      "text_chars": 2097,
+      "canonical": "https://www.ts9designs.com/permit-drawings/new-york.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/coffman-apts-indianapolis.html",
+      "status": 200,
+      "text_chars": 2940,
+      "canonical": "https://www.ts9designs.com/case-studies/coffman-apts-indianapolis.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/illinois.html",
+      "status": 200,
+      "text_chars": 2166,
+      "canonical": "https://www.ts9designs.com/permit-drawings/illinois.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/pet-supplies-plus-hamilton.html",
+      "status": 200,
+      "text_chars": 4150,
+      "canonical": "https://www.ts9designs.com/case-studies/pet-supplies-plus-hamilton.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/maryland.html",
+      "status": 200,
+      "text_chars": 1959,
+      "canonical": "https://www.ts9designs.com/permit-drawings/maryland.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/case-studies/chefs-roma-kitchen-henderson.html",
+      "status": 200,
+      "text_chars": 4198,
+      "canonical": "https://www.ts9designs.com/case-studies/chefs-roma-kitchen-henderson.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/virginia.html",
+      "status": 200,
+      "text_chars": 1893,
+      "canonical": "https://www.ts9designs.com/permit-drawings/virginia.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/tennessee.html",
+      "status": 200,
+      "text_chars": 1927,
+      "canonical": "https://www.ts9designs.com/permit-drawings/tennessee.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/california.html",
+      "status": 200,
+      "text_chars": 2375,
+      "canonical": "https://www.ts9designs.com/permit-drawings/california.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/new-jersey.html",
+      "status": 200,
+      "text_chars": 2278,
+      "canonical": "https://www.ts9designs.com/permit-drawings/new-jersey.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/washington.html",
+      "status": 200,
+      "text_chars": 1891,
+      "canonical": "https://www.ts9designs.com/permit-drawings/washington.html",
+      "noindex": false
+    },
+    {
+      "url": "https://www.ts9designs.com/permit-drawings/pennsylvania.html",
+      "status": 200,
+      "text_chars": 2168,
+      "canonical": "https://www.ts9designs.com/permit-drawings/pennsylvania.html",
+      "noindex": false
+    }
+  ],
+  "problems": [],
+  "could_not_fetch": []
+}

@@ -1,0 +1,142 @@
+{
+  "brand": "ts9designs",
+  "aliases": [
+    "TS9 Designs",
+    "TS9",
+    "ts9 designs"
+  ],
+  "domain": "ts9designs.com",
+  "sells": "permit-ready MEP, structural and fire protection drawings for residential and commercial projects",
+  "description": "ts9designs is an engineering and building-design firm that produces stamped, permit-ready MEP, structural, fire protection and building drawings for restaurants, retail, churches, warehouses, multifamily, ADUs and homes in 17 U.S. states, from $0.45/sq ft, typically in 4-10 days.",
+  "buyers": "small business owners doing a build-out (restaurants, salons, retail, daycares, churches), general contractors, builders and developers, and homeowners adding ADUs or additions",
+  "market": "US",
+  "devtool": false,
+  "audiences": [
+    {
+      "title": "Business owners",
+      "blurb": "owners opening or renovating a restaurant, salon, retail, office or daycare space who need permit drawings"
+    },
+    {
+      "title": "Contractors and builders",
+      "blurb": "GCs, builders and developers who need MEP/structural sets stamped for permit"
+    },
+    {
+      "title": "Homeowners",
+      "blurb": "homeowners adding an ADU, addition or duplex"
+    }
+  ],
+  "not_confused_with": [],
+  "competitors": {
+    "NY Engineers": {
+      "domain": "ny-engineers.com",
+      "aliases": [
+        "New York Engineers",
+        "NY-Engineers",
+        "Nearby Engineers"
+      ]
+    },
+    "Terrapin Engineering": {
+      "domain": "terrapincg.com",
+      "aliases": [
+        "Terrapin",
+        "TCG"
+      ]
+    },
+    "Cad Crowd": {
+      "domain": "cadcrowd.com",
+      "aliases": [
+        "CadCrowd"
+      ]
+    },
+    "Fiverr": "fiverr.com",
+    "Upwork": "upwork.com",
+    "PE Drawings": {
+      "domain": "pedrawings.com",
+      "aliases": [
+        "PEDrawings"
+      ]
+    },
+    "US Permit Drawings": {
+      "domain": "uspermitdrawings.com",
+      "aliases": [
+        "USPermitDrawings"
+      ]
+    },
+    "PE Engineer": {
+      "domain": "peengineer.com",
+      "aliases": [
+        "PEEngineer"
+      ]
+    },
+    "Residential PE": {
+      "domain": "residentialpe.com",
+      "aliases": [
+        "ResidentialPE"
+      ]
+    },
+    "Pineland Engineering": {
+      "domain": "pinelandengineering.com",
+      "aliases": [
+        "Pineland"
+      ]
+    },
+    "Pyra Engineering": {
+      "domain": "pyra-engineering.com",
+      "aliases": [
+        "Pyra"
+      ]
+    },
+    "National MEP Engineers": {
+      "domain": "natlmep.com",
+      "aliases": [
+        "National MEP",
+        "NatlMEP"
+      ]
+    },
+    "GreenbergFarrow": {
+      "domain": "greenbergfarrow.com",
+      "aliases": [
+        "Greenberg Farrow"
+      ]
+    },
+    "Michael D. Stewart PE": {
+      "domain": "mstewartpe.com",
+      "aliases": [
+        "Michael D. Stewart",
+        "M. Stewart PE"
+      ]
+    },
+    "DBR": {
+      "domain": "dbrinc.com",
+      "aliases": [
+        "DBR Inc"
+      ]
+    },
+    "Interplan": {
+      "domain": "interplanllc.com",
+      "aliases": [
+        "Interplan LLC"
+      ]
+    },
+    "ConstructionPermit.org": {
+      "domain": "constructionpermit.org",
+      "aliases": [
+        "ConstructionPermit"
+      ]
+    },
+    "Guru.com": {
+      "domain": "guru.com",
+      "aliases": []
+    },
+    "Thumbtack": {
+      "domain": "thumbtack.com",
+      "aliases": []
+    },
+    "Build With A Plan": {
+      "domain": "buildwithaplan.com",
+      "aliases": [
+        "BuildWithAPlan"
+      ]
+    }
+  }
+}
