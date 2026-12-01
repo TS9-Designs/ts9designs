@@ -9,10 +9,20 @@ ts9designs is not an architecture firm and does not represent itself as providin
 - [Homepage](https://www.ts9designs.com/): overview of services, pricing, and portfolio.
 - [About](https://www.ts9designs.com/about.html): firm background and licensure notice.
 - [Residential plans](https://www.ts9designs.com/residential.html): pre-designed and custom residential plan offerings.
+- [Builders and developers](https://www.ts9designs.com/builders.html): stamped MEP, structural, fire protection and building design drawings for commercial, multifamily and ground-up projects in 17 states.
 - [Permit-ready estimate calculator](https://www.ts9designs.com/permit-estimate.html): instant pricing-range estimate tool by project type, square footage, state, scope, and timeline.
 - [Case studies](https://www.ts9designs.com/case-studies/index.html): detailed project write-ups (MEP scope, challenges, outcomes) for real completed projects.
 - [Guide: how much permit drawings cost](https://www.ts9designs.com/guides/permit-drawing-cost.html): ts9designs price ranges by project type (restaurant build-out $4,900-$10,500 full set, $2,100-$3,500 MEP only; ground-up from $0.45/sq ft), single trades, and what moves a price up.
+- [Guide: Fiverr stamps vs a licensed engineer](https://www.ts9designs.com/guides/fiverr-stamp-vs-licensed-engineer.html): when a freelance drafter is fine, what an engineer's seal means, warning signs in a stamp offer, and how to check an engineer.
+- [Guide: permit rejected for missing MEP drawings](https://www.ts9designs.com/guides/permit-rejected-missing-mep.html): what to do with the review comments and how to resubmit.
 - [Guide: restaurant build-out permit drawings](https://www.ts9designs.com/guides/restaurant-build-out-permit-drawings.html): the drawings most cities ask for when you build out or renovate a restaurant, and what each covers.
+- [Guides](https://www.ts9designs.com/guides/): all permit-drawing guides by project type.
+- [Guide: ADU permit drawings](https://www.ts9designs.com/guides/adu-permit-drawings.html): the drawings most cities ask for when you build an accessory dwelling unit, and what each covers.
+- [Guide: home addition permit drawings](https://www.ts9designs.com/guides/home-addition-permit-drawings.html): the drawings for a room addition, bump-out or second story.
+- [Guide: duplex and small apartment permit drawings](https://www.ts9designs.com/guides/duplex-multifamily-permit-drawings.html): the drawings for a duplex, triplex, fourplex or small apartment building.
+- [Guide: retail, salon and office build-out permit drawings](https://www.ts9designs.com/guides/retail-salon-office-build-out-permit-drawings.html): the drawings for a store, salon or office in a leased space.
+- [Guide: warehouse and industrial permit drawings](https://www.ts9designs.com/guides/warehouse-industrial-permit-drawings.html): the drawings for a warehouse, distribution or light industrial building.
+- [Guide: church and banquet hall permit drawings](https://www.ts9designs.com/guides/church-banquet-hall-permit-drawings.html): the drawings for building or converting a church, banquet hall or event space.
 - [Where we work: permit drawings in 17 states](https://www.ts9designs.com/permit-drawings/): the states ts9designs covers.
 - [Permit drawings in Florida](https://www.ts9designs.com/permit-drawings/florida.html): what we draw and what Florida reviewers check (Florida Building Code 8th Edition, wind design).
 - [Permit drawings in Texas](https://www.ts9designs.com/permit-drawings/texas.html): what we draw and how Texas city codes and windstorm rules affect plans.
@@ -32,8 +42,18 @@ ts9designs is not an architecture firm and does not represent itself as providin
 - [Permit drawings in Virginia](https://www.ts9designs.com/permit-drawings/virginia.html): what we draw and the 2021 Virginia Uniform Statewide Building Code (since Jan 2024).
 - [Permit drawings in Washington](https://www.ts9designs.com/permit-drawings/washington.html): what we draw and the 2021 Washington State Building Code and energy code (since Mar 2024).
 - [Desert Shore Community Baptist Church, Bullhead City AZ](https://www.ts9designs.com/case-studies/church-arizona.html): MEP, fire alarm/life safety and structural engineering for a 25,416 sq ft church; approved in plan review.
+- [Chef's Roma Kitchen, Henderson NV](https://www.ts9designs.com/case-studies/chefs-roma-kitchen-henderson.html): permit drawings and MEP plans for a 5,200 sq ft full-service restaurant.
+- [Luccino's Pizza Tropicana, Las Vegas NV](https://www.ts9designs.com/case-studies/luccinos-pizza-tropicana.html): building design and MEP plans for a 3,600 sq ft restaurant.
+- [La Dolce Vita, Dover NH](https://www.ts9designs.com/case-studies/la-dolce-vita-dover.html): building design and full MEP plans for a restaurant.
+- [Conmigo Cafe, Western Pennsylvania](https://www.ts9designs.com/case-studies/conmigo-cafe.html): building design and MEP plans for a 1,850 sq ft coffee shop.
+- [Pet Supplies Plus, Hamilton NJ](https://www.ts9designs.com/case-studies/pet-supplies-plus-hamilton.html): full MEP engineering for a 7,800 sq ft retail store.
+- [Eyes on J Optometry, Sacramento CA](https://www.ts9designs.com/case-studies/eyes-on-j-optometry.html): MEP plans with Title 24 lighting, HVAC and electrical coordination.
+- [17058 S Robey Street Daycare, Hazel Crest IL](https://www.ts9designs.com/case-studies/robey-street-daycare.html): renovation MEP engineering for a 3,200 sq ft daycare.
+- [Bishop Pond, Indianapolis IN](https://www.ts9designs.com/case-studies/bishop-pond.html): full MEP engineering for a new-construction project.
+- [Coffman Apts, Indianapolis IN](https://www.ts9designs.com/case-studies/coffman-apts-indianapolis.html): full MEP design for a multi-unit residential development.
 - [Contact](https://www.ts9designs.com/contact.html): contact form and direct contact details.
 - [Privacy policy](https://www.ts9designs.com/privacypolicy.html)
+- [Terms of sale](https://www.ts9designs.com/terms.html): terms for buying pre-designed home plans.
 
 ## Services
 
