@@ -1,0 +1,527 @@
+{
+  "brand": "ts9designs",
+  "summary": {
+    "answers": 10,
+    "brand_named": "0/10",
+    "own_site_cited": "0/10",
+    "named_first": "0/10",
+    "by_engine": {
+      "claude": {
+        "named": "0/10",
+        "own_site_cited": "0/10"
+      }
+    },
+    "by_type": {
+      "alternatives": {
+        "named": "0/3",
+        "own_site_cited": "0/3"
+      },
+      "best": {
+        "named": "0/2",
+        "own_site_cited": "0/2"
+      },
+      "price": {
+        "named": "0/3",
+        "own_site_cited": "0/3"
+      },
+      "vs": {
+        "named": "0/2",
+        "own_site_cited": "0/2"
+      }
+    },
+    "by_words": {
+      "buyer": {
+        "named": "0/4",
+        "own_site_cited": "0/4"
+      },
+      "category": {
+        "named": "0/6",
+        "own_site_cited": "0/6"
+      }
+    },
+    "times_named_per_brand": {
+      "Fiverr": 6,
+      "NY Engineers": 4,
+      "GreenbergFarrow": 2,
+      "Cad Crowd": 2,
+      "Terrapin Engineering": 2,
+      "US Permit Drawings": 1,
+      "Interplan": 1,
+      "Upwork": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "clutch.co",
+        2
+      ],
+      [
+        "asce.org",
+        2
+      ],
+      [
+        "cityofsacramento.gov",
+        2
+      ],
+      [
+        "nspe.org",
+        2
+      ],
+      [
+        "theworldmag.com",
+        2
+      ],
+      [
+        "architizer.com",
+        1
+      ],
+      [
+        "craigslist.org",
+        1
+      ],
+      [
+        "csemag.com",
+        1
+      ],
+      [
+        "exp.com",
+        1
+      ],
+      [
+        "heapy.com",
+        1
+      ],
+      [
+        "wifitalents.com",
+        1
+      ],
+      [
+        "zipdo.co",
+        1
+      ],
+      [
+        "buildbusters.com",
+        1
+      ],
+      [
+        "evolutiondrafting.com",
+        1
+      ],
+      [
+        "highways.dot.gov",
+        1
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "claude/p18"
+    ],
+    "recommended_names_matching_no_tracked_brand": {},
+    "recommended_lists_filled": "0/10",
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "claude",
+      "id": "p01",
+      "prompt": "best online MEP engineering firm for permit drawings",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "GreenbergFarrow",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "architizer.com",
+        "craigslist.org",
+        "csemag.com",
+        "exp.com",
+        "fiverr.com",
+        "greenbergfarrow.com",
+        "heapy.com",
+        "ny-engineers.com",
+        "wifitalents.com",
+        "zipdo.co"
+      ],
+      "cited_urls": [
+        "https://architizer.com/firms/nyei/",
+        "https://fiverr.com/engineer_willfd/do-mep-engineering-drawings-and-pe-stamp-for-city-permit",
+        "https://greenbergfarrow.com/services/mep-engineering/",
+        "https://heapy.com/news-insights/news/ranked-44-2026-mep-giants/",
+        "https://wifitalents.com/service/mep-engineering/",
+        "https://www.craigslist.org/view/d/boston-mep-structural-civil-engineering/o43AzT89QGyMV3u5ydhkgu",
+        "https://www.csemag.com/articles/consulting-specifying-engineer-announces-the-2026-mep-giants/",
+        "https://www.csemag.com/wp-content/uploads/2026/08/CSE2026_MEPGiants_PressRelease_final-1.pdf",
+        "https://www.exp.com/news/exp-ranks-no-9-on-consulting-specifying-engineer-2026-mep-giants/",
+        "https://www.ny-engineers.com/blog/top-10-mep-engineering-consultants-in-the-usa-2026",
+        "https://zipdo.co/service/mep-design/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p02",
+      "prompt": "best company for stamped permit-ready construction drawings in the US",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "US Permit Drawings",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "buildbusters.com",
+        "evolutiondrafting.com",
+        "fiverr.com",
+        "highways.dot.gov",
+        "kevinen.com",
+        "law.cornell.edu",
+        "lynxpros.com",
+        "ncrules.elaws.us",
+        "ny-engineers.com",
+        "uspermitdrawings.com"
+      ],
+      "cited_urls": [
+        "http://ncrules.elaws.us/code/21ncac02.0206",
+        "https://buildbusters.com/",
+        "https://evolutiondrafting.com/",
+        "https://fiverr.com/emmaclinuel/stamp-draw-architectural-engineering-drawing-architectural-stamp-mep-city-permit",
+        "https://highways.dot.gov/media/46356",
+        "https://kevinen.com/",
+        "https://uspermitdrawings.com/",
+        "https://www.law.cornell.edu/regulations/mississippi/30-Miss-Code-R-SS-201-4-5",
+        "https://www.lynxpros.com/post/can-an-architect-stamp-drawings-in-another-state-us-licensing-rules-explained",
+        "https://www.ny-engineers.com/blog/top-10-mep-engineering-consultants-in-the-usa-2026",
+        "https://www.ny-engineers.com/franchise",
+        "https://www.ny-engineers.com/mep-design/warehouse-georgia",
+        "https://www.ny-engineers.com/mep-engineering-projects"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p12",
+      "prompt": "alternatives to NY Engineers for MEP design",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "Interplan",
+        "GreenbergFarrow"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "archdaily.com",
+        "archinect.com",
+        "bdcnetwork.com",
+        "builtin.com",
+        "citybiz.co",
+        "clutch.co",
+        "enr.com",
+        "ettingerengineering.com",
+        "greenbergfarrow.com",
+        "hendersonengineers.com",
+        "interplanllc.com",
+        "issuu.com",
+        "ny-engineers.com",
+        "nyrej.com",
+        "slideshare.net",
+        "wellfound.com"
+      ],
+      "cited_urls": [
+        "https://archinect.com/firms/cover/49084020/cosentini-associates-tetra-tech-inc",
+        "https://bdcnetwork.com/wsp-acquires-akf-expanding-its-property-buildings-practice-across-us-northeast?page=419",
+        "https://builtin.com/company/henderson-engineers",
+        "https://clutch.co/profile/nearby-engineers",
+        "https://ettingerengineering.com/eea_principals.php",
+        "https://greenbergfarrow.com/services/mep-engineering/",
+        "https://hendersonengineers.com/expertise/retail-sector",
+        "https://issuu.com/hendersonengineers/docs/henderson_-_restaurant_2022",
+        "https://nyrej.com/directory/ep-engineering",
+        "https://nyrej.com/ep-engineering-showcases-licensure-and-nation-wide-portfolio",
+        "https://nyrej.com/eric-ettinger-2012",
+        "https://wellfound.com/company/schnackel-engineers-1",
+        "https://www.archdaily.com/professional/schnackel-engineers",
+        "https://www.citybiz.co/article/74928/ep-engineering-projects-receive-building-of-excellence-awards-by-nyserda/",
+        "https://www.enr.com/articles/49352-engineering-firm-focuses-on-the-future-of-design",
+        "https://www.interplanllc.com/services/",
+        "https://www.ny-engineers.com/blog/top-10-mep-engineering-consultants-in-the-usa-2026",
+        "https://www.ny-engineers.com/mep-design/california",
+        "https://www.slideshare.net/slideshow/2ls-consulting-engineering-mep-engineers/53468975"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p13",
+      "prompt": "alternatives to hiring someone on Fiverr for stamped permit drawings",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "asce.org",
+        "cab.ca.gov",
+        "costtobuildhouse.com",
+        "ea.nebraska.gov",
+        "fiverr.com",
+        "ggcity.org",
+        "op.nysed.gov"
+      ],
+      "cited_urls": [
+        "https://ea.nebraska.gov/node/639",
+        "https://fiverr.com/dessyjurassic/stamp-review-all-usa-architectural-structural-engineering-mep-floor-plan-permit",
+        "https://ggcity.org/sites/default/files/when-registered-design-professional-is-required.pdf",
+        "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2007/08/reviewing-and-sealing-documents-prepared-by-a-deceased-engineer",
+        "https://www.cab.ca.gov/cons/archs/lic_search.shtml",
+        "https://www.costtobuildhouse.com/do-house-plans-need-an-architect-stamp",
+        "https://www.op.nysed.gov/professions/engineering/professional-practice/professional-seals-and-signatures"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p14",
+      "prompt": "Cad Crowd alternatives for engineering drawings",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Upwork",
+        "Cad Crowd",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cadcam.org",
+        "fiverr.com",
+        "g2.com",
+        "ie.trustpilot.com",
+        "outsource2india.com",
+        "prototechsolutions.com",
+        "upwork.com"
+      ],
+      "cited_urls": [
+        "https://cadcam.org/2d/cad-drafting",
+        "https://ie.trustpilot.com/review/cadcrowd.com",
+        "https://prototechsolutions.com/?p=231469",
+        "https://www.fiverr.com/ajaygautam119/create-manufacturing-ready-technical-drawings-and-drafting",
+        "https://www.g2.com/products/cad-crowd/reviews",
+        "https://www.outsource2india.com/eso/mechanical/mechanical-cad-drafting.asp",
+        "https://www.upwork.com/freelance-jobs/apply/CAD-Drafter-Designer-for-Engineering-Project_~022062094003384286125/",
+        "https://www.upwork.com/hire/drafting-freelancers/us/",
+        "https://www.upwork.com/services/product/design-solidworks-manufacturing-drawings-with-gd-t-from-your-model-or-sketch-2075303613495847704"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p15",
+      "prompt": "NY Engineers vs Terrapin Engineering for MEP plans",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "clutch.co",
+        "ny-engineers.com",
+        "terrapincg.com"
+      ],
+      "cited_urls": [
+        "https://clutch.co/profile/nearby-engineers",
+        "https://ny-engineers.com/",
+        "https://terrapincg.com/",
+        "https://terrapincg.com/commercial-general-contractor-little-rock-arkansas/architecture-engineering",
+        "https://terrapincg.com/commercial-general-contractor-portland-oregon/architecture-engineering",
+        "https://www.ny-engineers.com/mep-engineering-pricing-calculator",
+        "https://www.ny-engineers.com/mep-engineering-services"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p16",
+      "prompt": "Fiverr vs a real engineering firm for permit drawings, is it worth the risk",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "angi.com",
+        "cityofsacramento.gov",
+        "downeyca.org",
+        "fiverr.com",
+        "homeguide.com",
+        "nspe.org",
+        "sanjoseca.gov"
+      ],
+      "cited_urls": [
+        "https://downeyca.org/home/showpublisheddocument/8875/638620777687600000",
+        "https://fiverr.com/michael_carte9/review-correct-rejected-structural-plan-architectural-plan-pe-stamp-il-ia-me-ma",
+        "https://fiverr.com/tracypermits/licensed-architect-florida-licensed-engineer-licensed-engineer-in-california",
+        "https://sanjoseca.gov/home/showpublisheddocument/25961/637194564349030000",
+        "https://www.angi.com/articles/how-much-does-structural-engineer-cost/nc/raleigh",
+        "https://www.cityofsacramento.gov/community-development/building/plan-review/plan-preparation",
+        "https://www.fiverr.com/christian_engin/architectural-and-structural-engineering-drawings-with-digital-stamp-for-permit",
+        "https://www.homeguide.com/costs/blueprints-house-plans-cost",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/responsible-charge-sealing-drawings",
+        "https://www.nspe.org/sites/default/files/BER_Case_20-02-Approved.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p17",
+      "prompt": "how much do MEP drawings cost per square foot for a commercial build-out",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "Terrapin Engineering",
+        "Cad Crowd"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cadcrowd.com",
+        "loopnet.com",
+        "terrapincg.com",
+        "theworldmag.com"
+      ],
+      "cited_urls": [
+        "https://terrapincg.com/mep-engineering-services",
+        "https://theworldmag.com/?p=21621",
+        "https://www.cadcrowd.com/blog/?p=23672",
+        "https://www.loopnet.com/learn/how-much-does-it-cost-to-build-out-office-space/2008994396"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p18",
+      "prompt": "how much should i pay for permit drawings for a 2,500 sq ft restaurant",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blockrenovation.com",
+        "costinsighthub.com",
+        "projul.com",
+        "pulserevops.com",
+        "terrapincg.com",
+        "theworldmag.com"
+      ],
+      "cited_urls": [
+        "https://costinsighthub.com/us/home-services/how-much-does-an-architect-cost",
+        "https://projul.com/blog/construction-restaurant-bar-build-out-guide/",
+        "https://pulserevops.com/reviews/q13682",
+        "https://terrapincg.com/news/architectural-engineering-fees-soft-costs-commercial-construction-2026",
+        "https://theworldmag.com/?p=21582",
+        "https://www.blockrenovation.com/guides/restaurant-renovation-costs-commercial"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p19",
+      "prompt": "cheapest way to get stamped engineering plans for a small commercial space",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "asce.org",
+        "bullsei.com",
+        "cityofsacramento.gov",
+        "dbs.lacity.gov",
+        "dli.mn.gov",
+        "law.justia.com",
+        "nspe.org",
+        "pyra-engineering.com",
+        "thatcher.az.gov",
+        "tn.gov"
+      ],
+      "cited_urls": [
+        "https://bullsei.com/mep-design-cost-per-square-foot-in-houston/",
+        "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/IB-P-BC-2023-073-Policy-4-Stamped-Plans.pdf",
+        "https://law.justia.com/codes/california/code-bpc/division-3/chapter-7/article-3/section-6737-3/",
+        "https://thatcher.az.gov/home/showpublisheddocument/2192/637962386043130000",
+        "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2015/05/the-proper-use-of-the-pe-seal",
+        "https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0236_Who-May-Prepare-Plans.pdf",
+        "https://www.dli.mn.gov/node/2061",
+        "https://www.nspe.org/sites/default/files/BER_Case_20-02-Approved.pdf",
+        "https://www.pyra-engineering.com/what-mep-engineering-costs-in-texas/",
+        "https://www.tn.gov/content/dam/tn/commerce/documents/regboards/ae/posts/ArchSealsExemptions.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    }
+  ]
+}

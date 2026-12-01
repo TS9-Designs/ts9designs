@@ -1,0 +1,1416 @@
+{
+  "brand": "ts9designs",
+  "summary": {
+    "answers": 24,
+    "brand_named": "0/24",
+    "own_site_cited": "0/24",
+    "named_first": "0/24",
+    "by_engine": {
+      "claude": {
+        "named": "0/24",
+        "own_site_cited": "0/24",
+        "recommended": "0/24"
+      }
+    },
+    "by_type": {
+      "alternatives": {
+        "named": "0/3",
+        "own_site_cited": "0/3",
+        "recommended": "0/3"
+      },
+      "best": {
+        "named": "0/6",
+        "own_site_cited": "0/6",
+        "recommended": "0/6"
+      },
+      "howto": {
+        "named": "0/5",
+        "own_site_cited": "0/5",
+        "recommended": "0/5"
+      },
+      "persona": {
+        "named": "0/5",
+        "own_site_cited": "0/5",
+        "recommended": "0/5"
+      },
+      "price": {
+        "named": "0/3",
+        "own_site_cited": "0/3",
+        "recommended": "0/3"
+      },
+      "vs": {
+        "named": "0/2",
+        "own_site_cited": "0/2",
+        "recommended": "0/2"
+      }
+    },
+    "by_words": {
+      "buyer": {
+        "named": "0/16",
+        "own_site_cited": "0/16",
+        "recommended": "0/16"
+      },
+      "category": {
+        "named": "0/8",
+        "own_site_cited": "0/8",
+        "recommended": "0/8"
+      }
+    },
+    "times_named_per_brand": {
+      "Fiverr": 9,
+      "NY Engineers": 6,
+      "Terrapin Engineering": 6,
+      "Michael D. Stewart PE": 3,
+      "Pineland Engineering": 2,
+      "PE Engineer": 2,
+      "Residential PE": 2,
+      "GreenbergFarrow": 2,
+      "Upwork": 2,
+      "Interplan": 2,
+      "Cad Crowd": 2,
+      "Pyra Engineering": 1,
+      "PE Drawings": 1,
+      "US Permit Drawings": 1,
+      "DBR": 1,
+      "Build With A Plan": 1,
+      "Thumbtack": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "clutch.co",
+        4
+      ],
+      [
+        "nspe.org",
+        4
+      ],
+      [
+        "dbs.lacity.gov",
+        4
+      ],
+      [
+        "cityofsacramento.gov",
+        3
+      ],
+      [
+        "sanjoseca.gov",
+        3
+      ],
+      [
+        "architizer.com",
+        2
+      ],
+      [
+        "projul.com",
+        2
+      ],
+      [
+        "architecturaldesigns.com",
+        2
+      ],
+      [
+        "piedmont.ca.gov",
+        2
+      ],
+      [
+        "linkedin.com",
+        2
+      ],
+      [
+        "regulations.justia.com",
+        2
+      ],
+      [
+        "issuu.com",
+        2
+      ],
+      [
+        "pels.texas.gov",
+        2
+      ],
+      [
+        "angi.com",
+        2
+      ],
+      [
+        "homeadvisor.com",
+        2
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "claude/p04",
+      "claude/p06",
+      "claude/p08",
+      "claude/p11",
+      "claude/p20",
+      "claude/p21",
+      "claude/p22",
+      "claude/p24"
+    ],
+    "recommended_names_matching_no_tracked_brand": {},
+    "recommended_lists_filled": "24/24",
+    "brand_recommended": "0/24",
+    "brand_mentioned_not_recommended": "0/24",
+    "brand_recommended_first": "0/24",
+    "brand_positions_when_recommended": [],
+    "share_of_voice": {
+      "NY Engineers": "17.9%",
+      "Pineland Engineering": "7.1%",
+      "GreenbergFarrow": "7.1%",
+      "Terrapin Engineering": "7.1%",
+      "Michael D. Stewart PE": "7.1%",
+      "Interplan": "7.1%",
+      "Fiverr": "7.1%",
+      "Pyra Engineering": "3.6%",
+      "PE Drawings": "3.6%",
+      "PE Engineer": "3.6%",
+      "US Permit Drawings": "3.6%",
+      "Residential PE": "3.6%",
+      "ConstructionPermit.org": "3.6%",
+      "DBR": "3.6%",
+      "Build With A Plan": "3.6%",
+      "Upwork": "3.6%",
+      "Guru.com": "3.6%",
+      "Thumbtack": "3.6%"
+    },
+    "recommended_no_vendor": [
+      "claude/p04",
+      "claude/p05",
+      "claude/p06",
+      "claude/p08",
+      "claude/p11",
+      "claude/p13",
+      "claude/p17",
+      "claude/p18",
+      "claude/p19",
+      "claude/p20",
+      "claude/p21",
+      "claude/p22",
+      "claude/p23",
+      "claude/p24"
+    ],
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "claude",
+      "id": "b01",
+      "prompt": "what is ts9designs",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "ts9designs"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "ts9designs.com",
+        "zoominfo.com"
+      ],
+      "cited_urls": [
+        "https://ts9designs.com/",
+        "https://ts9designs.com/case-studies/conmigo-cafe.html",
+        "https://ts9designs.com/case-studies/la-dolce-vita-dover.html",
+        "https://ts9designs.com/contact.html",
+        "https://ts9designs.com/residential.html",
+        "https://www.ts9designs.com/about.html",
+        "https://www.zoominfo.com/p/Nadif-Bracey/11766301083"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b02",
+      "prompt": "how much does ts9designs cost",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "ts9designs"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "ts9designs.com"
+      ],
+      "cited_urls": [
+        "https://ts9designs.com/",
+        "https://ts9designs.com/builders.html",
+        "https://ts9designs.com/permit-estimate.html",
+        "https://www.ts9designs.com/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b03",
+      "prompt": "does ts9designs do fire alarm and fire protection plans",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "ts9designs"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "cal.com",
+        "ts9designs.com"
+      ],
+      "cited_urls": [
+        "https://cal.com/ts9designs/discoverycall",
+        "https://www.ts9designs.com/",
+        "https://www.ts9designs.com/permit-drawings/",
+        "https://www.ts9designs.com/permit-estimate.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b04",
+      "prompt": "ts9designs vs NY Engineers",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "ts9designs",
+        "NY Engineers",
+        "Upwork"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "clutch.co",
+        "github.com",
+        "goodfirms.co",
+        "ny-engineers.com",
+        "ts9designs.com"
+      ],
+      "cited_urls": [
+        "https://clutch.co/profile/nearby-engineers",
+        "https://github.com/TS9-Designs/ts9designs",
+        "https://ts9designs.com/",
+        "https://www.goodfirms.co/company/new-york-engineers",
+        "https://www.ny-engineers.com/about/locations/new-york",
+        "https://www.ny-engineers.com/engineering-services",
+        "https://www.ny-engineers.com/mep-design",
+        "https://www.ny-engineers.com/pricing"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b05",
+      "prompt": "is ts9designs good for restaurant permit drawings",
+      "type": "branded",
+      "words": "category",
+      "named_in_order": [
+        "ts9designs",
+        "Upwork"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": true,
+      "cited_domains": [
+        "ts9designs.com"
+      ],
+      "cited_urls": [
+        "https://ts9designs.com/",
+        "https://ts9designs.com/builders.html",
+        "https://ts9designs.com/case-studies/",
+        "https://ts9designs.com/case-studies/la-dolce-vita-dover.html",
+        "https://ts9designs.com/guides/restaurant-build-out-permit-drawings.html",
+        "https://ts9designs.com/permit-estimate.html"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p01",
+      "prompt": "best online MEP engineering firm for permit drawings",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "Pyra Engineering",
+        "Pineland Engineering",
+        "Fiverr",
+        "PE Engineer",
+        "Residential PE"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aeieng.com",
+        "clutch.co",
+        "csemag.com",
+        "fiverr.com",
+        "heapy.com",
+        "labellapc.com",
+        "ny-engineers.com",
+        "peengineer.com",
+        "pinelandengineering.com",
+        "pyra-engineering.com",
+        "residentialpe.com"
+      ],
+      "cited_urls": [
+        "https://aeieng.com/news/aei-ranks-among-the-top-15-in-cses-2026-mep-giants",
+        "https://clutch.co/go-to-review/mhl-consulting-pllc/417313",
+        "https://clutch.co/profile/nearby-engineers",
+        "https://fiverr.com/engineer_willfd/do-mep-engineering-drawings-and-pe-stamp-for-city-permit",
+        "https://fiverr.com/nauman_mep/do-mep-design-for-you-building",
+        "https://heapy.com/news-insights/news/ranked-44-2026-mep-giants/",
+        "https://labellapc.com/?p=31142",
+        "https://ny-engineers.com/about/our-team",
+        "https://peengineer.com/",
+        "https://pinelandengineering.com/seo/restaurant-mep-engineer-florida/",
+        "https://residentialpe.com/",
+        "https://www.csemag.com/2026-mep-giants-numbers-soar-compared-with-last-year/",
+        "https://www.ny-engineers.com/mep-design/california",
+        "https://www.pyra-engineering.com/services/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "NY Engineers",
+        "Pyra Engineering",
+        "Pineland Engineering"
+      ],
+      "recommended_as_matched": [
+        "NY Engineers",
+        "Pyra Engineering",
+        "Pineland Engineering"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p02",
+      "prompt": "best company for stamped permit-ready construction drawings in the US",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "Fiverr",
+        "PE Drawings",
+        "PE Engineer",
+        "US Permit Drawings",
+        "Residential PE"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "architecturalstudio.vercel.app",
+        "buildbusters.com",
+        "cca.hawaii.gov",
+        "constructionpermit.org",
+        "lynxpros.com",
+        "nspe.org",
+        "pedrawings.com",
+        "peengineer.com",
+        "residentialpe.com",
+        "txrac.com",
+        "unifiedstudioarchitect.com",
+        "uspermitdrawings.com"
+      ],
+      "cited_urls": [
+        "https://architecturalstudio.vercel.app/index.html",
+        "https://buildbusters.com/",
+        "https://cca.hawaii.gov/pvl/files/2025/03/Notice-Regarding-Plan-Stamping-Consumer-Resources.pdf",
+        "https://constructionpermit.org/",
+        "https://pedrawings.com/about/",
+        "https://pedrawings.com/services/",
+        "https://peengineer.com/",
+        "https://residentialpe.com/",
+        "https://unifiedstudioarchitect.com/pricing",
+        "https://uspermitdrawings.com/",
+        "https://www.lynxpros.com/post/can-an-architect-stamp-drawings-in-another-state-us-licensing-rules-explained",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/equipment-design-certification-plan-stamping",
+        "https://www.txrac.com/blog/how-much-does-an-architect-cost-to-draw-plans"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "PE Drawings",
+        "PE Engineer",
+        "US Permit Drawings",
+        "Residential PE",
+        "ConstructionPermit.org"
+      ],
+      "recommended_as_matched": [
+        "PE Drawings",
+        "PE Engineer",
+        "US Permit Drawings",
+        "Residential PE",
+        "ConstructionPermit.org"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p03",
+      "prompt": "top MEP and structural engineering services for small commercial projects",
+      "type": "best",
+      "words": "category",
+      "named_in_order": [
+        "GreenbergFarrow",
+        "NY Engineers",
+        "Terrapin Engineering",
+        "Michael D. Stewart PE",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "architizer.com",
+        "clutch.co",
+        "greenbergfarrow.com",
+        "mstewartpe.com",
+        "ny-engineers.com",
+        "terrapincg.com",
+        "theworldmag.com"
+      ],
+      "cited_urls": [
+        "https://architizer.com/firms/burke-structural-engineers-pc/",
+        "https://clutch.co/us/engineering/structural",
+        "https://greenbergfarrow.com/services/mep-engineering/",
+        "https://terrapincg.com/mep-engineering-services",
+        "https://terrapincg.com/structural-engineering-services",
+        "https://theworldmag.com/?p=21621",
+        "https://www.mstewartpe.com/post/mep-engineer-cape-coral-permit-approval",
+        "https://www.ny-engineers.com/franchise"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "GreenbergFarrow",
+        "NY Engineers",
+        "Terrapin Engineering",
+        "Michael D. Stewart PE"
+      ],
+      "recommended_as_matched": [
+        "GreenbergFarrow",
+        "NY Engineers",
+        "Terrapin Engineering",
+        "Michael D. Stewart PE"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p04",
+      "prompt": "the city says i need stamped plans to open my restaurant, who do i hire",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "brentwoodca.gov",
+        "cab.ca.gov",
+        "dawsoncountyga.gov",
+        "dbs.lacity.gov",
+        "newportbeachca.gov",
+        "projul.com",
+        "sf.gov"
+      ],
+      "cited_urls": [
+        "https://brentwoodca.gov/home/showpublisheddocument/2730/638421210445630000",
+        "https://dbs.lacity.gov/assembly-bill-671",
+        "https://projul.com/blog/construction-commercial-kitchen-build-out-guide/",
+        "https://projul.com/blog/construction-restaurant-bar-build-out-guide/",
+        "https://sf.gov/file/g-25",
+        "https://www.cab.ca.gov/cons/archs/lic_search.shtml",
+        "https://www.dawsoncountyga.gov/planning/page/change-tenanttenant-improvement-plans",
+        "https://www.newportbeachca.gov/home/showpublisheddocument/3557/635682493202100000"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p05",
+      "prompt": "where can i get plans drawn up for a building permit without hiring a local architect",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [
+        "Upwork",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "alamedaca.gov",
+        "architecturaldesigns.com",
+        "cityofsacramento.gov",
+        "costtobuildhouse.com",
+        "dbs.lacity.gov",
+        "fiverr.com",
+        "houseplans.net",
+        "mysiteplan.com",
+        "piedmont.ca.gov",
+        "santaclaraca.gov",
+        "theplancollection.com",
+        "upwork.com"
+      ],
+      "cited_urls": [
+        "https://dbs.lacity.gov/adu/approved-standard-plans",
+        "https://dbs.lacity.gov/node/2351",
+        "https://fiverr.com/thejackpro/draft-complete-residential-building-permit-plan-set",
+        "https://houseplans.net/about-our-plans/",
+        "https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Permit-Center/FormsHandoutsVer2/Who-May-Prepare-Plans",
+        "https://www.architecturaldesigns.com/blog/do-you-need-structural-engineering-for-your-house-plans",
+        "https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0236_Who-May-Prepare-Plans.pdf",
+        "https://www.costtobuildhouse.com/can-stock-house-plans-get-a-permit",
+        "https://www.mysiteplan.com/order",
+        "https://www.piedmont.ca.gov/services/permits/ADU/pre-approved-plans",
+        "https://www.santaclaraca.gov/our-city/departments-a-f/community-development/building-division/pre-approved-adu-plans",
+        "https://www.theplancollection.com/learn/building-codes-and-permits",
+        "https://www.upwork.com/services/product/design-complete-residential-2d-drawing-for-permit-applications-and-construction-1802939752840727902"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p06",
+      "prompt": "my contractor says i need an engineer to sign off on the electrical and plumbing for my salon build-out, who does that",
+      "type": "best",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cityofsacramento.gov",
+        "englewoodco.gov",
+        "santaclarita.gov",
+        "static.spokanecity.org",
+        "tampa.gov"
+      ],
+      "cited_urls": [
+        "https://santaclarita.gov/home/showpublisheddocument/4821/637290394296800000",
+        "https://static.spokanecity.org/documents/business/resources/guidesheets/construction/mep-plan-requirements-for-commercial-permitting-guide-sheet.pdf",
+        "https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0236_Who-May-Prepare-Plans.pdf",
+        "https://www.englewoodco.gov/home/showpublisheddocument/35806/639173879614100000",
+        "https://www.tampa.gov/sites/default/files/document/2026/permit_application_guide_commercial_alteration_ada.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p07",
+      "prompt": "who can do MEP drawings for a restaurant build-out in florida",
+      "type": "persona",
+      "words": "category",
+      "named_in_order": [
+        "Pineland Engineering",
+        "Michael D. Stewart PE",
+        "NY Engineers",
+        "Interplan"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "advanced-engineers.com",
+        "c-p.com",
+        "ehs.ufl.edu",
+        "interplanllc.com",
+        "linkedin.com",
+        "m.flsenate.gov",
+        "m2e.com",
+        "mepengineers.com",
+        "mstewartpe.com",
+        "myfloridahouse.gov",
+        "ny-engineers.com",
+        "pinelandengineering.com",
+        "www2.myfloridalicense.com"
+      ],
+      "cited_urls": [
+        "https://advanced-engineers.com/commercial/",
+        "https://interplanllc.com",
+        "https://m.flsenate.gov/Statutes/471.003",
+        "https://mepengineers.com/",
+        "https://pinelandengineering.com/services/restaurant-architect-engineer-florida/",
+        "https://pinelandengineering.com/services/restaurant-mep/",
+        "https://www.c-p.com",
+        "https://www.ehs.ufl.edu/wp-content/uploads/2024/03/Exemptions-Design-Requirements.pdf",
+        "https://www.linkedin.com/company/interplan/",
+        "https://www.m2e.com/services/mep-engineering/",
+        "https://www.mstewartpe.com/post/commercial-mep-engineer-fort-myers",
+        "https://www.myfloridahouse.gov/Statutes/2017/0471.003/",
+        "https://www.ny-engineers.com/mep-design/hospitality-florida",
+        "https://www2.myfloridalicense.com/hotels-restaurants/licensing/plan-review/",
+        "https://www2.myfloridalicense.com/hotels-restaurants/plan-review/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Pineland Engineering",
+        "Michael D. Stewart PE",
+        "NY Engineers",
+        "Interplan"
+      ],
+      "recommended_as_matched": [
+        "Pineland Engineering",
+        "Michael D. Stewart PE",
+        "NY Engineers",
+        "Interplan"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p08",
+      "prompt": "need drawings for a daycare renovation in pennsylvania to get a permit, who can help",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aiacentralpa.org",
+        "aiapa.org",
+        "aiapgh.org",
+        "calbertdesign.com",
+        "cdesignc.org",
+        "law.cornell.edu",
+        "pa.gov",
+        "pacodeandbulletin.gov",
+        "phila.gov",
+        "phillipsdonovanarchitects.com",
+        "rad-arch.com",
+        "regulations.justia.com"
+      ],
+      "cited_urls": [
+        "https://aiacentralpa.org/connect/find-an-architect",
+        "https://aiapa.org/resource/small-firm-exchange-sfx/",
+        "https://aiapgh.org/membership/directories/",
+        "https://calbertdesign.com/",
+        "https://calbertdesign.com/portfolio/",
+        "https://cdesignc.org/uploads/files/56684885212704368-2020-annual-report.pdf",
+        "https://law.cornell.edu/regulations/pennsylvania/55-Pa-Code-SS-3270-82",
+        "https://regulations.justia.com/states/pennsylvania/title-55/part-v/subpart-d/article-i/chapter-3270/physical-site/section-3270-62",
+        "https://www.pa.gov/agencies/dhs/departments-offices/ocdel-info/ocdel-bureau-certification-services.html",
+        "https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/uniform-construction-code-home/municipal-election-information-and-forms.html",
+        "https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/uniform-construction-code-home/municipal-elections-and-contact-information.html",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/individuals/labor-management-relations/bois/documents/uccmun.htm",
+        "https://www.pa.gov/services/dli/apply-for-a-uniform-construction-code-building-permit.html",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter403/s403.42a.html",
+        "https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/zoning-permits/get-a-zoning-permit-to-change-the-use-of-a-property/",
+        "https://www.phillipsdonovanarchitects.com/",
+        "https://www.phillipsdonovanarchitects.com/goddard-school",
+        "https://www.phillipsdonovanarchitects.com/map",
+        "https://www.rad-arch.com/project_category/daycare-education/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p09",
+      "prompt": "i'm a general contractor in texas looking for an engineer to stamp MEP plans fast for a retail tenant improvement",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "NY Engineers",
+        "DBR",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "issuu.com",
+        "ny-engineers.com",
+        "pels.texas.gov",
+        "tdlr.texas.gov"
+      ],
+      "cited_urls": [
+        "https://issuu.com/dbrinc/docs/tenant_interiors_brochure",
+        "https://pels.texas.gov/downloads/lawrules.pdf",
+        "https://pels.texas.gov/enforce_faqs.htm",
+        "https://pels.texas.gov/firmseal_faq.htm",
+        "https://www.ny-engineers.com/mep-design/retail-texas",
+        "https://www.pels.texas.gov/downloads/ethics_exam.pdf",
+        "https://www.tdlr.texas.gov/TABS/Projects/TABS2025010230",
+        "https://www.tdlr.texas.gov/ab/abfaq.htm"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "NY Engineers",
+        "DBR"
+      ],
+      "recommended_as_matched": [
+        "NY Engineers",
+        "DBR"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p10",
+      "prompt": "who can draw ADU permit plans with structural and MEP for under a few thousand dollars",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [
+        "Build With A Plan",
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "adus-ai.com",
+        "buildwithaplan.com",
+        "cali-adu.com",
+        "cityofpasadena.net",
+        "dwell.com",
+        "fiverr.com",
+        "laconstructioncompliance.com",
+        "oaklandca.gov",
+        "piedmont.ca.gov",
+        "sequoialodges.com",
+        "zheight.ai"
+      ],
+      "cited_urls": [
+        "https://cali-adu.com/blog/adu-design-mistakes-california/",
+        "https://fiverr.com/sleekarchitect/design-complete-adu-permit-plans-with-structural-and-mep-drawings",
+        "https://sequoialodges.com/adu-plans-somerville.html",
+        "https://www.adus-ai.com/",
+        "https://www.buildwithaplan.com/blog/adu-design-cost",
+        "https://www.cityofpasadena.net/planning/planning-division/community-planning/accessory-dwelling-units/adu-standard-plans-program/",
+        "https://www.dwell.com/article/how-to-build-preapproved-adu-plans-2244e277",
+        "https://www.laconstructioncompliance.com/adu/adu-plans/",
+        "https://www.oaklandca.gov/My-Household/Building-and-Remodeling/Homeowner-Projects-Permits/Accessory-Dwelling-Units-ADUs/Apply-for-Detached-ADUs-with-Pre-Approved-Plans",
+        "https://www.piedmont.ca.gov/services/permits/ADU/pre-approved-plans",
+        "https://zheight.ai/adu-permit-set"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Build With A Plan"
+      ],
+      "recommended_as_matched": [
+        "Build With A Plan"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p11",
+      "prompt": "permit drawings for a church fellowship hall addition in arizona, who should we use",
+      "type": "persona",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aia-arizona.org",
+        "architizer.com",
+        "azleg.gov",
+        "bgwservices.com",
+        "capla.arizona.edu",
+        "churchproduction.com",
+        "issuu.com",
+        "maricopa.gov"
+      ],
+      "cited_urls": [
+        "https://aia-arizona.org/architect/todd-associates-inc/",
+        "https://architizer.com/projects/sabino-road-baptist-church/",
+        "https://azleg.gov/ars/32/00144.htm",
+        "https://bgwservices.com/church-builder-arizona",
+        "https://capla.arizona.edu/node/2103",
+        "https://churchproduction.com/churchdesign/projects/tucson-church-designed-for-community-partnership",
+        "https://issuu.com/toddandassociates/docs/tai_digital_worship_brochure",
+        "https://www.azleg.gov/legtext/57leg/1R/summary/S.1051RAGE_ASPASSEDHOUSE.DOCX.htm",
+        "https://www.churchproduction.com/churchdesign/cover-stories/inside-arizona-s-christ-lutheran-vail/",
+        "https://www.maricopa.gov/6431/Professional-Registrants-Seals-on-Buildi"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p12",
+      "prompt": "alternatives to NY Engineers for MEP design",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Interplan",
+        "GreenbergFarrow",
+        "NY Engineers"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "clutch.co",
+        "events.commercialobserver.com",
+        "greenbergfarrow.com",
+        "interplanllc.com",
+        "linkedin.com",
+        "ny-engineers.com",
+        "nyrej.com",
+        "slideshare.net"
+      ],
+      "cited_urls": [
+        "https://clutch.co/profile/nearby-engineers",
+        "https://events.commercialobserver.com/series/61fcd2d3e7ff/show_speaker_details",
+        "https://greenbergfarrow.com/services/mep-engineering/",
+        "https://linkedin.com/company/ep-engineering",
+        "https://nyrej.com/property-of-the-month-ryan-soames-engineering-delivers-comprehensive-mep-services-for-hutong-restaurant-renovation",
+        "https://www.interplanllc.com/services/",
+        "https://www.linkedin.com/company/interplan/",
+        "https://www.ny-engineers.com/about-us",
+        "https://www.ny-engineers.com/blog/top-10-mep-engineering-consultants-in-the-usa-2026",
+        "https://www.ny-engineers.com/franchise",
+        "https://www.ny-engineers.com/mep-design/retail-texas",
+        "https://www.ny-engineers.com/mep-engineering-services",
+        "https://www.slideshare.net/slideshow/2ls-consulting-engineering-mep-engineers/53468975"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Interplan",
+        "GreenbergFarrow"
+      ],
+      "recommended_as_matched": [
+        "Interplan",
+        "GreenbergFarrow"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p13",
+      "prompt": "alternatives to hiring someone on Fiverr for stamped permit drawings",
+      "type": "alternatives",
+      "words": "buyer",
+      "named_in_order": [
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "angi.com",
+        "dpw.lacounty.gov",
+        "fiverr.com",
+        "fixr.com",
+        "homeadvisor.com",
+        "ncbels.org",
+        "nspe.org",
+        "regulations.justia.com",
+        "sanramon.ca.gov",
+        "seattle.gov"
+      ],
+      "cited_urls": [
+        "https://angi.com/articles/how-much-does-structural-engineer-cost.htm",
+        "https://dpw.lacounty.gov/building-and-safety/adu/pre-approved",
+        "https://fiverr.com/dessyjurassic/stamp-review-all-usa-architectural-structural-engineering-mep-floor-plan-permit",
+        "https://fixr.com/costs/draftsman",
+        "https://homeadvisor.com/cost/architects-and-engineers/hire-a-draftsperson",
+        "https://homeadvisor.com/cost/architects-and-engineers/hire-an-engineer",
+        "https://regulations.justia.com/states/colorado/700/730/rule-4-ccr-730-1/section-4-ccr-730-1-5",
+        "https://sanramon.ca.gov/our_city/departments_and_divisions/community_development/planning_services/city_permit_ready_adu_plans",
+        "https://seattle.gov/documents/departments/opcd/ongoinginitiatives/encouragingbackyardcottages/opcdpreapproveddadusubmissionguide.pdf",
+        "https://www.ncbels.org/wp-content/uploads/2023/03/Seal-Brochure-Final.pdf",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/responsible-charge-sealing-drawings"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p14",
+      "prompt": "Cad Crowd alternatives for engineering drawings",
+      "type": "alternatives",
+      "words": "category",
+      "named_in_order": [
+        "Upwork",
+        "Fiverr",
+        "Cad Crowd",
+        "Thumbtack"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cadcam.org",
+        "cadcrowd.com",
+        "drawings.archicgi.com",
+        "fiverr.com",
+        "g2.com",
+        "ie.trustpilot.com",
+        "thumbtack.com",
+        "upwork.com"
+      ],
+      "cited_urls": [
+        "https://drawings.archicgi.com/cad-drawing-services-5-factors-that-affect-the-cost-of-an-outsource-drafting-project/",
+        "https://fiverr.com/resources/guides/costs/mechanical-engineering-specialist",
+        "https://ie.trustpilot.com/review/cadcrowd.com",
+        "https://www.cadcam.org/blog/cad-drafting-services-prices-what-to-expect-when-outsourcing",
+        "https://www.cadcrowd.com/blog/top-31-sites-to-hire-freelance-mechanical-drafters-remote-drafting-for-your-company/",
+        "https://www.g2.com/compare/cad-crowd-vs-guru-com",
+        "https://www.g2.com/products/cad-crowd/reviews",
+        "https://www.thumbtack.com/nj/windsor/cad-drafters/cad-outsourcing",
+        "https://www.upwork.com/hire/engineering-drawing-freelancers/",
+        "https://www.upwork.com/hire/engineering-drawing-freelancers/us/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Upwork",
+        "Fiverr",
+        "Guru.com",
+        "Thumbtack"
+      ],
+      "recommended_as_matched": [
+        "Upwork",
+        "Fiverr",
+        "Guru.com",
+        "Thumbtack"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p15",
+      "prompt": "NY Engineers vs Terrapin Engineering for MEP plans",
+      "type": "vs",
+      "words": "category",
+      "named_in_order": [
+        "NY Engineers",
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "bark.com",
+        "clutch.co",
+        "ny-engineers.com",
+        "terrapincg.com"
+      ],
+      "cited_urls": [
+        "https://clutch.co/profile/nearby-engineers",
+        "https://ny-engineers.com/",
+        "https://ny-engineers.com/request-an-mep-engineering-proposal",
+        "https://terrapincg.com/commercial-general-contractor-indianapolis-indiana/architecture-engineering",
+        "https://terrapincg.com/commercial-general-contractor-madison-wisconsin/architecture-engineering",
+        "https://terrapincg.com/commercial-general-contractor-newark-new-jersey/architecture-engineering",
+        "https://terrapincg.com/mep-engineering",
+        "https://terrapincg.com/mep-engineering-services",
+        "https://www.bark.com/en/company/new-york-engineers/1BvoV/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "NY Engineers",
+        "Terrapin Engineering"
+      ],
+      "recommended_as_matched": [
+        "NY Engineers",
+        "Terrapin Engineering"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p16",
+      "prompt": "Fiverr vs a real engineering firm for permit drawings, is it worth the risk",
+      "type": "vs",
+      "words": "buyer",
+      "named_in_order": [
+        "Fiverr"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "angi.com",
+        "chulavistaca.gov",
+        "fiverr.com",
+        "hartfordct.gov",
+        "homeadvisor.com",
+        "nspe.org",
+        "pels.texas.gov",
+        "portland.gov"
+      ],
+      "cited_urls": [
+        "https://chulavistaca.gov/home/showpublisheddocument/890/635401990606270000",
+        "https://fiverr.com/engr_elijah_/design-professional-architectural-pe-and-mep-stamp-graphics",
+        "https://fiverr.com/powelldannylee/sign-stamp-architectural-and-engineering-drawing-for-city-permit",
+        "https://fiverr.com/williams_fax/licensed-pe-ca-stamp-architectural-structural-permit-drawings-usa",
+        "https://homeadvisor.com/cost/architects-and-engineers/hire-an-engineer",
+        "https://pels.texas.gov/newsletters/20220317_eNewsSupplement.html",
+        "https://www.angi.com/articles/how-much-does-structural-engineer-cost/ny/new-york",
+        "https://www.hartfordct.gov/Government/Departments/DDS/DDS-Services/Apply-for-a-Permit?oc_lang=am",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/equipment-design-certification-plan-stamping",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/responsible-charge-sealing-drawings",
+        "https://www.nspe.org/sites/default/files/BER_Case_20-02-Approved.pdf",
+        "https://www.portland.gov/ppd/get-permit/building-permit-plans"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Fiverr"
+      ],
+      "recommended_as_matched": [
+        "Fiverr"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p17",
+      "prompt": "how much do MEP drawings cost per square foot for a commercial build-out",
+      "type": "price",
+      "words": "category",
+      "named_in_order": [
+        "Cad Crowd",
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cadcrowd.com",
+        "loopnet.com",
+        "terrapincg.com"
+      ],
+      "cited_urls": [
+        "https://terrapincg.com/mep-engineering-services",
+        "https://www.cadcrowd.com/blog/?p=23672",
+        "https://www.loopnet.com/learn/how-much-does-it-cost-to-build-out-office-space/2008994396"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p18",
+      "prompt": "how much should i pay for permit drawings for a 2,500 sq ft restaurant",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blockrenovation.com",
+        "partner.kurlon.com",
+        "projul.com",
+        "terrapincg.com"
+      ],
+      "cited_urls": [
+        "https://partner.kurlon.com/news/restaurant-fit-out-cost-guide-8211-adnan-painting-and-remodeling.html",
+        "https://projul.com/blog/construction-restaurant-bar-build-out-guide/",
+        "https://terrapincg.com/news/architectural-engineering-fees-soft-costs-commercial-construction-2026",
+        "https://www.blockrenovation.com/guides/restaurant-renovation-costs-commercial?hsLang=en"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p19",
+      "prompt": "cheapest way to get stamped engineering plans for a small commercial space",
+      "type": "price",
+      "words": "buyer",
+      "named_in_order": [
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "dbs.lacity.gov",
+        "loopnet.com",
+        "nspe.org",
+        "op.nysed.gov",
+        "sanjoseca.gov",
+        "terrapincg.com",
+        "thatcher.az.gov"
+      ],
+      "cited_urls": [
+        "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/IB-P-BC-2023-073-Policy-4-Stamped-Plans.pdf",
+        "https://terrapincg.com/mep-engineering-services",
+        "https://thatcher.az.gov/home/showpublisheddocument/2192/637962386043130000",
+        "https://www.loopnet.com/learn/how-much-does-it-cost-to-build-out-office-space/2008994396",
+        "https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/responsible-charge-sealing-drawings",
+        "https://www.op.nysed.gov/professions/architecture/professional-practice/when-an-architect%27s-seal-and-signature-are-not-required",
+        "https://www.sanjoseca.gov/home/showpublisheddocument/25961/638845608877830000"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p20",
+      "prompt": "what drawings does the city need to permit a restaurant build-out",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "arlingtontx.gov",
+        "cityofboise.org",
+        "cityofpleasantonca.gov",
+        "duluthmn.gov",
+        "elsegundo.org",
+        "emd.saccounty.gov",
+        "princegeorgescountymd.gov",
+        "sanjoseca.gov",
+        "tn.gov",
+        "vdh.virginia.gov"
+      ],
+      "cited_urls": [
+        "https://duluthmn.gov/media/eguppevj/hood-suppression-permitting-process.pdf",
+        "https://elsegundo.org/home/showpublisheddocument/965/637133080161330000",
+        "https://emd.saccounty.gov:443/EH/Documents/Preview%20Checklist%20for%20Food%20Establishment%20Plan%20Review.pdf",
+        "https://tn.gov/content/dam/tn/health/documents/Food_Review_Plan.pdf",
+        "https://www.arlingtontx.gov/files/assets/city/v/3/fire/documents/fire-prevention/construction-guide-kitchen.pdf",
+        "https://www.cityofboise.org/media/14243/518-minor-ti-submittal-checklist_fillable_feb-2022.pdf",
+        "https://www.cityofpleasantonca.gov/assets/our-government/community-development/permits-forms-fees/Food%20Service%20Establishment%20%28FSE%29%20Guide%2001.26.pdf",
+        "https://www.princegeorgescountymd.gov/sites/default/files/media-document/Plan%20Screening%20Checklist%20for%20the%20Health%20Review%20Section%20UPDATED.pdf",
+        "https://www.sanjoseca.gov/home/showpublisheddocument/121851/639099618207870000",
+        "https://www.vdh.virginia.gov/content/uploads/sites/85/2016/12/Food-Establishment-Permit-Checklist.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p21",
+      "prompt": "how do i get a building permit for a warehouse fit-out, what plans do i need",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "ablis.business.gov.au",
+        "arlingtontx.gov",
+        "cityofboise.org",
+        "cityofpleasantonca.gov",
+        "cityofsacramento.gov",
+        "cityofvancouver.us",
+        "clark.wa.gov",
+        "fresno.gov",
+        "knox.vic.gov.au",
+        "monroewa.gov",
+        "phoenix.gov",
+        "wyndham.vic.gov.au"
+      ],
+      "cited_urls": [
+        "https://ablis.business.gov.au/service/vic/building-permit-city-of-whitehorse/27893",
+        "https://cityofboise.org/media/18831/516-commercial-racking-shelving-submittal-checklist_july-2024_fillable.pdf",
+        "https://clark.wa.gov/community-development/racking-permit-requirements",
+        "https://monroewa.gov/DocumentCenter/View/17989/105613-High-Piled-Combustible-Storage",
+        "https://www.Wyndham.vic.gov.au/sites/default/files/2016-06/Information%20to%20be%20Lodged%20for%20Building%20Permits%20Commercial%20and%20Industrial%20Projects%20-%201617.pdf",
+        "https://www.arlingtontx.gov/files/assets/city/v/1/fire/documents/fire-prevention/construction-guide-high-piled-combustible-storage.pdf",
+        "https://www.cityofpleasantonca.gov/assets/our-government/community-development/permits-forms-fees/Storage%20racks%2C%20display%20cases%2C%20and%20shelving%2001.26.pdf",
+        "https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0231_Remodel-and-Tenant-Improvement-Submittal-Checklist-Commercial.pdf",
+        "https://www.cityofvancouver.us/business/building-construction/commercial-building-permits/commercial-storage-racks-and-piles-checklist/",
+        "https://www.fresno.gov/wp-content/uploads/2023/07/Commercial-Rack-Plan-Check-Submittal.pdf",
+        "https://www.knox.vic.gov.au/sites/default/files/2021-04/checklist-fitout.pdf",
+        "https://www.phoenix.gov/pddsite/Documents/TRT/dsd_trt_pdf_00339.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p22",
+      "prompt": "my permit got rejected because the plans didn't have MEP, what do i do now",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "ci.carmel.ca.us",
+        "houstonpermittingcenter.org",
+        "longbeach.gov",
+        "sanjoseca.gov",
+        "webfiles.clarkcountynv.gov"
+      ],
+      "cited_urls": [
+        "https://ci.carmel.ca.us/sites/default/files/file-attachments/sog_19-12_designer_requirements_for_permit_applications_supercedes_sog_17-03.pdf",
+        "https://longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/information-bulletins/ib-013",
+        "https://sanjoseca.gov/business/development-services-permit-center/building-permit-services-appointments/resubmittal-revision-service",
+        "https://webfiles.clarkcountynv.gov/Building%20&%20Fire%20Prevention/Industry%20Notices/2023/Most%20commonly%20missed%20items%20on%20a%20plan%20review%20(06142023",
+        "https://www.houstonpermittingcenter.org/news-events/comments-missing-applicant-response-letter"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p23",
+      "prompt": "how long does it take to get permit-ready engineering drawings",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [
+        "Michael D. Stewart PE",
+        "Terrapin Engineering"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "architecturaldesigns.com",
+        "leaseai-blog.vercel.app",
+        "lynnwoodwa.gov",
+        "mstewartpe.com",
+        "terrapincg.com",
+        "wa-contractor-directory-v2.pages.dev"
+      ],
+      "cited_urls": [
+        "https://leaseai-blog.vercel.app/posts/commercial-lease-build-out-permit-approvals-guide.html",
+        "https://lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/2024.08.22-permit-center-review-times.pdf",
+        "https://lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/permit-applications-amp-forms/permit-center-review-times-2024.10.23.pdf",
+        "https://terrapincg.com/commercial-construction-process-project-delivery-2026",
+        "https://wa-contractor-directory-v2.pages.dev/guides/tenant-improvement-process-wa",
+        "https://www.architecturaldesigns.com/services/structural-engineering",
+        "https://www.mstewartpe.com/post/engineer-for-permit-drawings-sw-florida",
+        "https://www.mstewartpe.com/post/structural-engineer-fort-myers-permit-ready-drawings",
+        "https://www.mstewartpe.com/post/structural-engineering-permit-timeline-florida"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p24",
+      "prompt": "do i need an engineer's stamp for an ADU in california",
+      "type": "howto",
+      "words": "buyer",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "california.public.law",
+        "cityofdixonca.gov",
+        "dbs.lacity.gov",
+        "ladpw.org",
+        "santamonica.gov"
+      ],
+      "cited_urls": [
+        "https://california.public.law/codes/ca_bus_and_prof_code_section_5537",
+        "https://california.public.law/codes/ca_bus_and_prof_code_section_6737.1",
+        "https://dbs.lacity.gov/sites/default/files/efs/pdf/publications/StdPlnPrgms/ReadytoDesign_CompleteListingofCriteria_Guidelines.pdf",
+        "https://ladpw.org:443/bsd/lib/fp/Building/Residential/Accessory%20Dwelling%20Units/Minimum%20Plan%20Submittal%20Guidelines%20for%20ADUs.pdf",
+        "https://www.cityofdixonca.gov/media/Permits/Policies%20and%20Information/Architect%20or%20Engineer%20Required.pdf",
+        "https://www.santamonica.gov/media/CDD/Building%20%26%20Safety/Information%20Bulletins/IB%20-%202024-23%20-%20Accessory%20Dwelling%20Units%20Requirements%20for%20PreApproval.pdf"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    }
+  ]
+}
