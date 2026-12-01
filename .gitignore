@@ -14,3 +14,6 @@ error_log
 
 # Local editor session files
 .claude/
+
+# Local AI-visibility audit working files (kept out of the repo)
+aeo/
