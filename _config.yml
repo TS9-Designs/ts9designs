@@ -10,5 +10,6 @@ exclude:
   - .env.example
   - mailer-worker/
   - tools/
+  - aeo/
   - node_modules/
   - vendor/
