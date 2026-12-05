@@ -24,6 +24,11 @@
 .ab-btn-line { border: 1px solid #cbd5e1; color: var(--brand-navy); }
 .ab-btn-line:hover { border-color: var(--brand-navy); color: var(--brand-navy); }
 .ab-btn:focus-visible { outline: 2px solid var(--brand-navy); outline-offset: 3px; }
+.ab-pics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.ab-pic-link { display: block; color: inherit; text-decoration: none; }
+.ab-pic-link:focus-visible { outline: 2px solid var(--brand-navy); outline-offset: 3px; border-radius: 12px; }
+.ab-pic-cap { display: block; margin-top: var(--space-2); font-size: var(--font-size-sm); color: #64748b; }
+.ab-pic-link:hover .ab-pic-cap { color: var(--brand-navy); }
 .ab-pic { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.06); }
 
 .ab-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: var(--space-8) 0 0; border-top: 1px solid #e6ebf1; }
