@@ -76,3 +76,11 @@ Optional: `MAILCHIMP_STATUS` = `pending` makes Mailchimp send its own
 confirmation email first (default is `subscribed`, because the Worker already
 sends a welcome email). Watch for `Mailchimp subscribed` or
 `Mailchimp subscribe failed` in `wrangler tail`.
+
+## Lead tracker
+
+When `TRACKER_INTAKE_SECRET` is set, each contact and estimate request is also
+added to the lead tracker with the source "Website". Newsletter sign-ups are
+not. A tracker failure is logged and never shown to the visitor.
+
+    wrangler secret put TRACKER_INTAKE_SECRET   # same value as WEBSITE_INTAKE_SECRET in the tracker's Netlify settings

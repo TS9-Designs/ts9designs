@@ -128,6 +128,14 @@ export default {
         .catch((err) => console.error("Mailchimp subscribe failed:", err)));
     }
 
+    // Contact and estimate requests also become cards in the lead tracker.
+    // Newsletter sign-ups are not leads.
+    if (env.TRACKER_INTAKE_SECRET && formType !== "newsletter") {
+      ctx.waitUntil(addToTracker(env, formType, fields, email)
+        .then(() => console.log(`Tracker lead added: ${formType}`))
+        .catch((err) => console.error("Tracker lead failed:", err)));
+    }
+
     // Server-side copy of the browser's Lead event (Meta Conversions API).
     // Only runs when the visitor accepted cookies (the client sends `meta`
     // only then) and the access token secret is set.
@@ -142,6 +150,36 @@ export default {
     return json({ ok: true }, 200, origin);
   }
 };
+
+// One card per person, per form, per day, so a double submit doesn't make two.
+async function addToTracker(env, formType, fields, email) {
+  const address = email.toLowerCase();
+  const name = fields.name && fields.name !== "Website Lead" ? fields.name : address;
+  const asked = [
+    fields.estimateLow || fields.estimateHigh
+      ? `Website estimate $${fields.estimateLow || "0"} to $${fields.estimateHigh || "0"}` : "",
+    fields.budget ? `Budget ${fields.budget}` : "",
+    fields.scope || fields.message || ""
+  ].filter(Boolean).join(". ");
+
+  const res = await fetch(env.TRACKER_INTAKE_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-intake-secret": env.TRACKER_INTAKE_SECRET },
+    signal: AbortSignal.timeout(10_000),
+    body: JSON.stringify({
+      externalId: `web:${formType}:${new Date().toISOString().slice(0, 10)}:${address}`.slice(0, 100),
+      name,
+      email: address,
+      phone: fields.phone,
+      type: fields.projectType,
+      size: fields.approxSize || fields.squareFootage,
+      location: fields.location || [fields.city, fields.state].filter(Boolean).join(", "),
+      start: fields.timeline,
+      scope: asked
+    })
+  });
+  if (!res.ok) throw new Error(`Tracker error ${res.status}: ${(await res.text().catch(() => "")).slice(0, 200)}`);
+}
 
 const MAILCHIMP_TAGS = {
   newsletter: "Website newsletter",

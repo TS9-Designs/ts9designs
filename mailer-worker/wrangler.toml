@@ -9,6 +9,9 @@ FROM_EMAIL = "ts9designs <info@ts9designs.com>"
 ESTIMATE_CC_EMAIL = "nadif@ts9designs.com"
 # Sites whose Turnstile tokens are accepted (never localhost here).
 TURNSTILE_HOSTNAMES = "www.ts9designs.com,ts9designs.com"
+# Contact and estimate requests are added here as leads, once the
+# TRACKER_INTAKE_SECRET secret is set.
+TRACKER_INTAKE_URL = "https://tracker.ts9designs.com/api/lead-intake"
 
 # Secret (never in this file): set with
 #   wrangler secret put RESEND_API_KEY
