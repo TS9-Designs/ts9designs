@@ -14,6 +14,7 @@ ts9designs is not an architecture firm and does not represent itself as providin
 - [Case studies](https://www.ts9designs.com/case-studies/index.html): detailed project write-ups (MEP scope, challenges, outcomes) for real completed projects.
 - [Guide: how much permit drawings cost](https://www.ts9designs.com/guides/permit-drawing-cost.html): ts9designs price ranges by project type (restaurant build-out $4,900-$10,500 full set, $2,100-$3,500 MEP only; ground-up from $0.45/sq ft), single trades, and what moves a price up.
 - [Guide: Fiverr stamps vs a licensed engineer](https://www.ts9designs.com/guides/fiverr-stamp-vs-licensed-engineer.html): when a freelance drafter is fine, what an engineer's seal means, warning signs in a stamp offer, and how to check an engineer.
+- [Guide: MEP drawings for a permit](https://www.ts9designs.com/guides/mep-drawings-for-permit.html): what mechanical, electrical and plumbing sheets cover, when they need a stamp, and what they cost.
 - [Guide: permit rejected for missing MEP drawings](https://www.ts9designs.com/guides/permit-rejected-missing-mep.html): what to do with the review comments and how to resubmit.
 - [Guide: restaurant build-out permit drawings](https://www.ts9designs.com/guides/restaurant-build-out-permit-drawings.html): the drawings most cities ask for when you build out or renovate a restaurant, and what each covers.
 - [Guides](https://www.ts9designs.com/guides/): all permit-drawing guides by project type.
