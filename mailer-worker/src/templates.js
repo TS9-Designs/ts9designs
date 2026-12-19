@@ -125,13 +125,35 @@ function ctaButton(href, label) {
     </div>`;
 }
 
-function rangeBox(low, high) {
-  if (!low && !high) return "";
+// "5096" -> "5,096"; anything that isn't a plain number is passed through.
+function money(value) {
+  const n = Number(value);
+  return Number.isFinite(n) && String(value).trim() !== "" ? n.toLocaleString("en-US") : String(value || "0");
+}
+
+function rangeText(fields) {
+  if (!fields.estimateLow && !fields.estimateHigh) return "";
+  return `$${money(fields.estimateLow)} - $${money(fields.estimateHigh)}${fields.estimateOversize ? "+" : ""}`;
+}
+
+// What the visitor chose, shown back to them in the auto-reply.
+function projectSummary(fields) {
+  return fieldList([
+    ["Project", fields.projectType],
+    ["Square footage", fields.squareFootage],
+    ["Location", [fields.city, fields.state].filter(Boolean).join(", ")],
+    ["Scope", fields.scope === "Per project type" ? "" : fields.scope],
+    ["Timeline", fields.timeline]
+  ]);
+}
+
+function rangeBox(text) {
+  if (!text) return "";
   return `
     <div style="margin:18px 0 4px;text-align:center;">
       <div style="display:inline-block;background:${BRAND.cardBg};border-radius:12px;padding:16px 26px;">
         <div style="font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:${BRAND.muted};margin-bottom:5px;">Estimated Range</div>
-        <div style="font-size:24px;font-weight:700;color:${BRAND.dark};">$${escapeHtml(low || "0")} - $${escapeHtml(high || "0")}</div>
+        <div style="font-size:24px;font-weight:700;color:${BRAND.dark};">${escapeHtml(text)}</div>
       </div>
     </div>`;
 }
@@ -201,7 +223,7 @@ export function renderEstimateEmail(fields, sourcePage) {
       ["State / City", [fields.state, fields.city].filter(Boolean).join(" — ")],
       ["Scope", fields.scope],
       ["Timeline", fields.timeline],
-      ["Estimate Range", (fields.estimateLow || fields.estimateHigh) ? `$${fields.estimateLow || "0"} - $${fields.estimateHigh || "0"}` : ""]
+      ["Estimate Range", rangeText(fields) + (fields.estimateOversize ? " (larger than the standard range covers)" : "")]
     ]) +
     ctaButton(mailtoHref(fields.email), `Reply to ${escapeHtml(firstName(fields.name))}`);
 
@@ -219,8 +241,9 @@ export function renderEstimateEmail(fields, sourcePage) {
 export function renderEstimateAutoReply(fields) {
   const bodyHtml = `
     <p style="margin:0;font-size:14px;line-height:1.6;color:${BRAND.text};text-align:center;">We've received your estimate request and will follow up shortly.</p>
-    ${rangeBox(fields.estimateLow, fields.estimateHigh)}
-    <p style="margin:10px 0 0;font-size:12px;line-height:1.6;color:${BRAND.muted};text-align:center;">This range is preliminary, based on the details you shared — final pricing is confirmed after review.</p>
+    ${rangeBox(rangeText(fields))}
+    <p style="margin:10px 0 0;font-size:12px;line-height:1.6;color:${BRAND.muted};text-align:center;">${fields.estimateOversize ? "Your project is larger than this range typically covers, so treat it as a starting point. " : ""}This range is preliminary, based on the details you shared — final pricing is confirmed after review.</p>
+    <div style="margin:18px 0 0;">${projectSummary(fields)}</div>
     <div style="margin:20px 0 0;padding:16px 20px;background:${BRAND.cardBg};border-radius:12px;text-align:center;">
       <p style="margin:0;font-size:13px;line-height:1.6;color:${BRAND.text};">Have floor plans, site photos, or reference images? Just reply to this email and attach them — it helps us scope your project faster.</p>
     </div>

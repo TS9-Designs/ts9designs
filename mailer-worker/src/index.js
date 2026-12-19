@@ -157,7 +157,7 @@ async function addToTracker(env, formType, fields, email) {
   const name = fields.name && fields.name !== "Website Lead" ? fields.name : address;
   const asked = [
     fields.estimateLow || fields.estimateHigh
-      ? `Website estimate $${fields.estimateLow || "0"} to $${fields.estimateHigh || "0"}` : "",
+      ? `Website estimate $${fields.estimateLow || "0"} to $${fields.estimateHigh || "0"}${fields.estimateOversize ? "+ (larger than standard range)" : ""}` : "",
     fields.budget ? `Budget ${fields.budget}` : "",
     fields.scope || fields.message || ""
   ].filter(Boolean).join(". ");

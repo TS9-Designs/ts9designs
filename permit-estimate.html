@@ -225,6 +225,7 @@
 
             <input type="hidden" id="estimateLow" name="estimateLow">
             <input type="hidden" id="estimateHigh" name="estimateHigh">
+            <input type="hidden" id="estimateOversize" name="estimateOversize">
             <input type="hidden" id="sourcePage" name="sourcePage">
             <input type="hidden" id="submittedAt" name="submittedAt">
             <input type="hidden" id="userAgent" name="userAgent">
@@ -306,7 +307,10 @@
   <script>
     // Service states (per business scope) — full US list not shown
     const stateOptions = [
-      "AZ", "CA", "DC", "FL", "GA", "IL", "MD", "NC", "NJ", "NV", "NY", "OH", "PA", "TN", "TX", "VA", "WA"
+      ["AZ", "Arizona"], ["CA", "California"], ["DC", "District of Columbia"], ["FL", "Florida"],
+      ["GA", "Georgia"], ["IL", "Illinois"], ["MD", "Maryland"], ["NC", "North Carolina"],
+      ["NJ", "New Jersey"], ["NV", "Nevada"], ["NY", "New York"], ["OH", "Ohio"],
+      ["PA", "Pennsylvania"], ["TN", "Tennessee"], ["TX", "Texas"], ["VA", "Virginia"], ["WA", "Washington"]
     ];
 
     const pricingRules = {
@@ -468,7 +472,8 @@
         scope: selectOptionLabel(scopeSelect, raw.scope || "") || raw.scope || "",
         timeline: selectOptionLabel(document.getElementById("timeline"), raw.timeline || "") || raw.timeline || "",
         estimateLow: raw.estimateLow || "",
-        estimateHigh: raw.estimateHigh || ""
+        estimateHigh: raw.estimateHigh || "",
+        estimateOversize: raw.estimateOversize || ""
       };
     }
 
@@ -743,8 +748,11 @@
       const scopeFactor = usedAltPrice ? 1 : (pricingRules.scopeFactor[normalizedScope] || 1);
       const timelineFactor = pricingRules.timelineFactor[timeline] || 1;
 
-      const low = Math.round(baseLow * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
-      const high = Math.round(baseHigh * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
+      // Rounded up to a clean figure ($50 under $10,000, $100 above) so the range
+      // doesn't claim cents-level precision, and never lands under a guide price.
+      const tidy = (n) => { const step = n < 10000 ? 50 : 100; return Math.ceil(n / step) * step; };
+      const low = tidy(baseLow * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
+      const high = tidy(baseHigh * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
 
       // A fixed price only covers so much floor area; per-sq-ft prices scale on
       // their own but the guide stops at 100,000 sq ft.
@@ -768,7 +776,7 @@
       return [
         cardTitle("projectType"),
         sqft ? `${sqft.toLocaleString("en-US")} sq ft` : "",
-        stateSelect.value,
+        selectOptionLabel(stateSelect, stateSelect.value),
         document.getElementById("scope").value === "per-type" ? "" : cardTitle("scope"),
         cardTitle("timeline")
       ].filter(Boolean).join(" \u00B7 ");
@@ -841,6 +849,7 @@
 
       document.getElementById("estimateLow").value = estimate.mode === "full" ? estimate.low : "";
       document.getElementById("estimateHigh").value = estimate.mode === "full" ? estimate.high : "";
+      document.getElementById("estimateOversize").value = estimate.mode === "full" && estimate.oversize ? "yes" : "";
       document.getElementById("sourcePage").value = window.location.href;
       document.getElementById("submittedAt").value = new Date().toISOString();
       document.getElementById("userAgent").value = navigator.userAgent;
@@ -949,10 +958,10 @@
       syncActiveCardsForInput("scope");
     }
 
-    stateOptions.forEach((stateCode) => {
+    stateOptions.forEach(([stateCode, stateName]) => {
       const option = document.createElement("option");
       option.value = stateCode;
-      option.textContent = stateCode;
+      option.textContent = stateName;
       stateSelect.appendChild(option);
     });
 
