@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="/assets/css/tokens.css?v=20261118">
   <link rel="stylesheet" href="/assets/css/site-header.css?v=20261118">
   <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261120" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/assets/css/estimate.css?v=20261127">
+  <link rel="stylesheet" href="/assets/css/estimate.css?v=20261219">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ts9designs">
   <meta property="og:url" content="https://www.ts9designs.com/permit-estimate.html">
@@ -56,37 +56,46 @@
         <div class="pe-grid">
           <form id="estimate-form" novalidate>
             <p class="pe-prog-text" id="wizardProgressText">Step 1 of 5 &mdash; Project Type</p>
-            <div class="pe-prog" id="wizardProgress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="pe-prog" id="wizardProgress" aria-hidden="true"></div>
 
-            <div class="pe-step step-section">
+            <div class="pe-step step-section" data-label="Project Type">
               <h2 class="pe-q" id="q-type" tabindex="-1">What are you planning to build? *</h2>
               <div class="pe-tiles" id="projectTypeCards" role="group" aria-labelledby="q-type">
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="single-family-home">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="residential">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
               <span>Residential Home</span>
             </button>
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="apartments-5-20">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="apartments">
               <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg>
               <span>Apartments / Multi-Family</span>
             </button>
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="restaurant-buildout">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="restaurant">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4V2H3z"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6"/><path d="M21 15v7a2 2 0 0 1-2 2H5"/></svg>
               <span>Restaurant</span>
             </button>
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="retail-salon-office-buildout">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="retail">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M10 12h4"/><path d="M12 22v-10"/></svg>
               <span>Retail / Office</span>
             </button>
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="warehouse-ground-up">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="warehouse">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
               <span>Warehouse / Industrial</span>
             </button>
-            <button class="option-card pe-tile" type="button" data-input-id="projectType" data-value="special-use-ground-up">
+            <button class="option-card pe-tile" type="button" data-input-id="projectCategory" data-value="other">
               <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
               <span>Other Commercial</span>
             </button>
               </div>
-              <select id="projectType" name="projectType" class="guided-hidden-select" aria-labelledby="q-type" tabindex="-1" required>
+              <button class="option-card pe-alt" type="button" data-input-id="projectCategory" data-value="engineering">Engineering, fire protection or site plans only</button>
+              <select id="projectCategory" class="guided-hidden-select" aria-labelledby="q-type" tabindex="-1" required>
+                <option value="">Select project type</option>
+              </select>
+            </div>
+
+            <div class="pe-step step-section" data-label="Project Details" data-step="detail" hidden>
+              <h2 class="pe-q" id="q-subtype" tabindex="-1">Which best describes your project? *</h2>
+              <div class="pe-rows" id="subtypeCards" role="group" aria-labelledby="q-subtype"></div>
+              <select id="projectType" name="projectType" class="guided-hidden-select" aria-labelledby="q-subtype" tabindex="-1" required>
             <option value="">Select project type</option>
             <option value="single-family-home">Residential - Single-Family Home</option>
             <option value="custom-floor-plan">Residential - Custom Floor Plan</option>
@@ -112,12 +121,12 @@
             <option value="full-mep-commercial">Engineering Only - Full MEP (Commercial)</option>
             <option value="fire-alarm">Fire Protection - Fire Alarm</option>
             <option value="fire-sprinkler">Fire Protection - Fire Sprinkler</option>
-            <option value="energy-compliance">Fire Protection - Energy Compliance</option>
-            <option value="site-plans">Fire Protection - Site Plans</option>
+            <option value="energy-compliance">Engineering Only - Energy Compliance</option>
+            <option value="site-plans">Engineering Only - Site Plans</option>
           </select>
             </div>
 
-            <div class="pe-step step-section">
+            <div class="pe-step step-section" data-label="Square Footage &amp; Location">
               <div class="pe-fields">
                 <div class="pe-field">
                   <label for="squareFootage">Estimated Square Footage *</label>
@@ -141,7 +150,7 @@
               </div>
             </div>
 
-            <div class="pe-step step-section">
+            <div class="pe-step step-section" data-label="Design Scope" data-step="scope">
               <h2 class="pe-q" id="q-scope" tabindex="-1">What level of design do you need? *</h2>
               <div class="pe-rows" id="scopeCards" role="group" aria-labelledby="q-scope">
             <button class="option-card pe-row" type="button" data-input-id="scope" data-value="full-set">
@@ -163,7 +172,7 @@
               <p class="pe-hint" id="scopeHint">Scope options update based on selected project type.</p>
             </div>
 
-            <div class="pe-step step-section">
+            <div class="pe-step step-section" data-label="Timeline">
               <h2 class="pe-q" id="q-timeline" tabindex="-1">Desired Timeline *</h2>
               <div class="pe-rows" id="timelineCards" role="group" aria-labelledby="q-timeline">
             <button class="option-card pe-row" type="button" data-input-id="timeline" data-value="standard">
@@ -187,7 +196,7 @@
           </select>
             </div>
 
-            <div class="pe-step step-section">
+            <div class="pe-step step-section" data-label="Contact Info">
               <h2 class="pe-q" id="contactStepLabel" tabindex="-1">Where should we reach you? *</h2>
               <input class="hp-field" type="text" name="ts9_hp" id="ts9_hp" tabindex="-1" autocomplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other">
               <div class="pe-fields is-contact" role="group" aria-labelledby="contactStepLabel">
@@ -248,14 +257,15 @@
             </div>
             <div class="pe-est" id="estimatePanel">
               <p class="pe-est-label">ts9designs estimate range</p>
-              <p class="pe-est-value" id="estimateRange">$0 - $0</p>
+              <p class="pe-est-value" id="estimateRange">&mdash;</p>
               <p class="pe-summary" id="estimateSummary" hidden></p>
+              <p class="pe-note" id="estimateNote" hidden></p>
               <p class="pe-stamp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4 4 10-10"/></svg>Stamp Included</p>
               <p class="pe-disc">This range updates continuously in the background as you refine project details. Final pricing is confirmed after ts9designs reviews jurisdiction requirements, permitting complexity, and full coordination scope. Civil plans are not included (we can refer preferred civil partners in TX, AZ, and FL).</p>
               <details class="pe-how">
                 <summary>How this range is calculated</summary>
                 <ul class="pe-break">
-                  <li><span>TS9 guideline base</span><strong id="basePrice">$0 - $0</strong></li>
+                  <li><span>TS9 guideline base</span><strong id="basePrice">&mdash;</strong></li>
                   <li><span>Location Factor</span><strong id="locationFactor">x1.00</strong></li>
                   <li><span>Project Complexity Factor</span><strong id="complexityFactor">x1.00</strong></li>
                   <li><span>Scope &amp; Timeline Factor</span><strong id="scopeTimelineFactor">x1.00</strong></li>
@@ -285,7 +295,7 @@
       </div>
     </section>
 
-    <div class="pe-bar is-away" id="estimateBar" aria-hidden="true"><span>ts9designs estimate range</span><strong id="estimateBarRange">$0 - $0</strong></div>
+    <div class="pe-bar is-away" id="estimateBar" aria-hidden="true"><span>ts9designs estimate range</span><strong id="estimateBarRange">&mdash;</strong></div>
   </main>
 
 <div id="site-footer-root" data-footer-variant="compact"></div>
@@ -342,6 +352,28 @@
         priority: 1.12,
         rush: 1.25
       },
+      // Largest size each fixed price comfortably covers. Past it the range is
+      // shown as a starting point ("$X+") and we confirm the price after review.
+      // These cut-offs are judgment calls, not Price Guide numbers.
+      typicalMaxSqft: {
+        "single-family-home": 6000,
+        "duplex-triplex-quadplex": 8000,
+        "apartments-5-20": 25000,
+        "restaurant-buildout": 6000,
+        "retail-salon-office-buildout": 8000,
+        "liquor-smoke-buildout": 5000,
+        "medical-dental-ti": 6000,
+        "gas-station-ground-up": 6000,
+        "ground-up-restaurant": 8000,
+        "mechanical-only": 15000,
+        "electrical-only": 15000,
+        "plumbing-only": 15000,
+        "full-mep-small": 10000,
+        "fire-alarm": 15000,
+        "fire-sprinkler": 15000
+      },
+      // The Price Guide stops at 100,000 sq ft.
+      maxGuideSqft: 100000,
       highCostStates: ["CA", "NY", "NJ", "WA", "DC"],
       midCostStates: ["FL", "MD", "NV", "TX", "VA", "IL"]
     };
@@ -361,9 +393,62 @@
       "mep-only": "MEP Only",
       "discipline-only": "Single Discipline Only",
       "fire-or-energy": "Fire Protection / Energy / Site",
-      "not-sure": "Not Sure (Need Recommendation)"
+      "not-sure": "Not Sure (Need Recommendation)",
+      "per-type": "Per project type"
     };
     const availableScopeCards = ["full-set", "mep-only"];
+
+    // The tiles are categories; the details step picks the exact project type.
+    const projectCategories = {
+      residential: { title: "Residential Home", options: [
+        ["single-family-home", "Single-family home", "Full set for a new house."],
+        ["custom-floor-plan", "Building design plans only", "Floor plans and elevations, without structural or MEP."],
+        ["duplex-triplex-quadplex", "Duplex, triplex or fourplex", "Two to four units under one roof."]
+      ] },
+      apartments: { title: "Apartments / Multi-Family", options: [
+        ["apartments-5-20", "5 to 20 units", ""],
+        ["apartments-20-60", "20 to 60 units", ""],
+        ["apartments-60-plus", "More than 60 units", ""]
+      ] },
+      restaurant: { title: "Restaurant", options: [
+        ["restaurant-buildout", "Build-out in an existing space", "Tenant space in an existing building."],
+        ["ground-up-restaurant", "New building", "Ground-up restaurant."]
+      ] },
+      retail: { title: "Retail / Office", options: [
+        ["retail-salon-office-buildout", "Retail, salon or office build-out", ""],
+        ["liquor-smoke-buildout", "Liquor store or smoke shop build-out", ""],
+        ["medical-dental-ti", "Medical or dental tenant improvement", ""],
+        ["retail-center-ground-up", "New retail center", "Ground-up."]
+      ] },
+      warehouse: { title: "Warehouse / Industrial", options: [
+        ["warehouse-ground-up", "Warehouse", "Ground-up."],
+        ["large-warehouse-ground-up", "Large warehouse", "Ground-up, priced at a lower per-sq-ft rate."]
+      ] },
+      other: { title: "Other Commercial", options: [
+        ["special-use-ground-up", "Church or other special use", "Ground-up."],
+        ["gas-station-ground-up", "Gas station", "Ground-up."],
+        ["hotel-motel-ground-up", "Hotel or motel", "Ground-up."]
+      ] },
+      engineering: { title: "Engineering, fire protection or site plans only", options: [
+        ["mechanical-only", "Mechanical", ""],
+        ["electrical-only", "Electrical", ""],
+        ["plumbing-only", "Plumbing", ""],
+        ["full-mep-small", "Full MEP, small project", ""],
+        ["full-mep-commercial", "Full MEP, commercial", ""],
+        ["fire-alarm", "Fire alarm", ""],
+        ["fire-sprinkler", "Fire sprinkler", ""],
+        ["energy-compliance", "Energy code documents", ""],
+        ["site-plans", "Site plan", ""]
+      ] }
+    };
+    // These are already a single service, so "Full Design / Engineering Only"
+    // doesn't apply and the scope question is skipped.
+    const fixedScopeTypes = new Set([
+      "custom-floor-plan", "mechanical-only", "electrical-only", "plumbing-only", "full-mep-small",
+      "full-mep-commercial", "fire-alarm", "fire-sprinkler", "energy-compliance", "site-plans"
+    ]);
+    const categorySelect = document.getElementById("projectCategory");
+    const subtypeCards = document.getElementById("subtypeCards");
     let wizardController = null;
 
     function toEstimateFields(formData) {
@@ -387,24 +472,61 @@
       };
     }
 
-    function bindSelectionCards() {
-      const cards = document.querySelectorAll(".option-card[data-input-id][data-value]");
-      cards.forEach((card) => {
-        card.setAttribute("aria-pressed", "false");
-        card.dataset.selected = "false";
-        card.addEventListener("click", (event) => {
-          event.preventDefault();
-          const inputId = card.getAttribute("data-input-id");
-          const nextValue = card.getAttribute("data-value");
-          const input = document.getElementById(inputId);
-          if (!input) return;
+    function bindCard(card) {
+      card.setAttribute("aria-pressed", "false");
+      card.dataset.selected = "false";
+      card.addEventListener("click", (event) => {
+        event.preventDefault();
+        const inputId = card.getAttribute("data-input-id");
+        const nextValue = card.getAttribute("data-value");
+        const input = document.getElementById(inputId);
+        if (!input) return;
 
-          input.value = nextValue;
-          input.dispatchEvent(new Event("input", { bubbles: true }));
-          input.dispatchEvent(new Event("change", { bubbles: true }));
-          syncActiveCardsForInput(inputId);
-        });
+        input.value = nextValue;
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        input.dispatchEvent(new Event("change", { bubbles: true }));
+        syncActiveCardsForInput(inputId);
       });
+    }
+
+    function bindSelectionCards() {
+      document.querySelectorAll(".option-card[data-input-id][data-value]").forEach(bindCard);
+    }
+
+    // Fill the details step with the options for the chosen tile.
+    function applyCategory() {
+      const category = projectCategories[categorySelect.value];
+      const previous = projectTypeSelect.value;
+      subtypeCards.innerHTML = "";
+      if (category) {
+        category.options.forEach(([value, title, desc]) => {
+          const card = document.createElement("button");
+          card.type = "button";
+          card.className = "option-card pe-row";
+          card.dataset.inputId = "projectType";
+          card.dataset.value = value;
+          const text = document.createElement("span");
+          const b = document.createElement("b");
+          b.textContent = title;
+          text.appendChild(b);
+          if (desc) {
+            const d = document.createElement("span");
+            d.className = "pe-desc";
+            d.textContent = desc;
+            text.appendChild(d);
+          }
+          const radio = document.createElement("span");
+          radio.className = "pe-radio";
+          radio.setAttribute("aria-hidden", "true");
+          card.append(text, radio);
+          bindCard(card);
+          subtypeCards.appendChild(card);
+        });
+      }
+      if (!category || !category.options.some((o) => o[0] === previous)) projectTypeSelect.value = "";
+      syncActiveCardsForInput("projectType");
+      updateScopeOptions();
+      renderEstimate();
     }
 
     function syncActiveCardsForInput(inputId) {
@@ -422,7 +544,7 @@
     }
 
     function syncAllActiveCards() {
-      ["projectType", "scope", "timeline"].forEach(syncActiveCardsForInput);
+      ["projectCategory", "projectType", "scope", "timeline"].forEach(syncActiveCardsForInput);
     }
 
     function formatUsd(value) {
@@ -584,19 +706,16 @@
       const timeline = document.getElementById("timeline").value;
       const normalizedScope = scope === "not-sure" ? "full-set" : scope;
 
-      if (!projectType || !squareFootage || !state) {
-        return {
-          low: 0, high: 0, baseLow: 0, baseHigh: 0,
-          stateFactor: 1, marketFactor: 1, permitFactor: 1, coordinationFactor: 1, reviewFactor: 1, scopeFactor: 1, timelineFactor: 1
-        };
-      }
-
+      const blank = {
+        mode: "empty", oversize: false, low: 0, high: 0, baseLow: 0, baseHigh: 0,
+        stateFactor: 1, marketFactor: 1, permitFactor: 1, coordinationFactor: 1, reviewFactor: 1, scopeFactor: 1, timelineFactor: 1
+      };
       const projectRule = pricingRules.ranges[projectType];
-      if (!projectRule) {
-        return {
-          low: 0, high: 0, baseLow: 0, baseHigh: 0,
-          stateFactor: 1, marketFactor: 1, permitFactor: 1, coordinationFactor: 1, reviewFactor: 1, scopeFactor: 1, timelineFactor: 1
-        };
+      if (!projectType || !projectRule) return blank;
+
+      // Type chosen, size or state not yet: show the Price Guide range as it is.
+      if (!squareFootage || !state) {
+        return Object.assign(blank, { mode: "type", rule: projectRule });
       }
 
       let baseLow = 0;
@@ -627,7 +746,12 @@
       const low = Math.round(baseLow * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
       const high = Math.round(baseHigh * stateFactor * marketFactor * permitFactor * coordinationFactor * reviewFactor * scopeFactor * timelineFactor);
 
-      return { low, high, baseLow, baseHigh, stateFactor, marketFactor, permitFactor, coordinationFactor, reviewFactor, scopeFactor, timelineFactor };
+      // A fixed price only covers so much floor area; per-sq-ft prices scale on
+      // their own but the guide stops at 100,000 sq ft.
+      const typicalMax = pricingRules.typicalMaxSqft[projectType];
+      const oversize = squareFootage > pricingRules.maxGuideSqft || (projectRule.type === "fixed" && !!typicalMax && squareFootage > typicalMax);
+
+      return { mode: "full", oversize, low, high, baseLow, baseHigh, stateFactor, marketFactor, permitFactor, coordinationFactor, reviewFactor, scopeFactor, timelineFactor };
     }
 
     // "Restaurant · 2,400 sq ft · FL · Full Design · Standard (4-6 weeks)":
@@ -645,7 +769,7 @@
         cardTitle("projectType"),
         sqft ? `${sqft.toLocaleString("en-US")} sq ft` : "",
         stateSelect.value,
-        cardTitle("scope"),
+        document.getElementById("scope").value === "per-type" ? "" : cardTitle("scope"),
         cardTitle("timeline")
       ].filter(Boolean).join(" \u00B7 ");
     }
@@ -654,11 +778,16 @@
     const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     let shownRange = [0, 0];
     let rangeFrame = 0;
-    function tweenRange(low, high) {
+    function showStaticRange(text) {
+      cancelAnimationFrame(rangeFrame);
+      shownRange = [0, 0];
+      document.getElementById("estimateRange").textContent = text;
+    }
+    function tweenRange(low, high, suffix = "") {
       const node = document.getElementById("estimateRange");
       cancelAnimationFrame(rangeFrame);
       const from = shownRange.slice();
-      const done = () => { shownRange = [low, high]; node.textContent = `${formatUsd(low)} - ${formatUsd(high)}`; };
+      const done = () => { shownRange = [low, high]; node.textContent = `${formatUsd(low)} - ${formatUsd(high)}${suffix}`; };
       if (reduceMotionQuery.matches || (from[0] === low && from[1] === high)) { done(); return; }
       const start = performance.now();
       const step = (now) => {
@@ -666,7 +795,7 @@
         const e = 1 - Math.pow(1 - t, 3);
         const a = Math.round(from[0] + (low - from[0]) * e);
         const b = Math.round(from[1] + (high - from[1]) * e);
-        node.textContent = `${formatUsd(a)} - ${formatUsd(b)}`;
+        node.textContent = `${formatUsd(a)} - ${formatUsd(b)}${suffix}`;
         if (t < 1) { rangeFrame = requestAnimationFrame(step); } else { done(); }
       };
       rangeFrame = requestAnimationFrame(step);
@@ -675,8 +804,29 @@
     function renderEstimate() {
       const estimate = calculateEstimate();
 
-      const rangeText = `${formatUsd(estimate.low)} - ${formatUsd(estimate.high)}`;
-      tweenRange(estimate.low, estimate.high);
+      const formatRate = (n) => `$${n.toFixed(2)}`;
+      let rangeText = "";
+      let note = "";
+      if (estimate.mode === "full") {
+        const suffix = estimate.oversize ? "+" : "";
+        rangeText = `${formatUsd(estimate.low)} - ${formatUsd(estimate.high)}${suffix}`;
+        tweenRange(estimate.low, estimate.high, suffix);
+        if (estimate.oversize) note = "This is larger than the standard range covers, so treat it as a starting point. We confirm the final price after reviewing your project.";
+      } else if (estimate.mode === "type") {
+        const rule = estimate.rule;
+        rangeText = rule.type === "perSqft"
+          ? `${formatRate(rule.lowRate)} - ${formatRate(rule.highRate)} / sq ft`
+          : `${formatUsd(rule.low)} - ${formatUsd(rule.high)}`;
+        showStaticRange(rangeText);
+        note = "Starting range. Add your size and state to refine it.";
+      } else {
+        rangeText = "\u2014";
+        showStaticRange(rangeText);
+        note = "Choose a project type to see your range.";
+      }
+      const noteNode = document.getElementById("estimateNote");
+      noteNode.textContent = note;
+      noteNode.hidden = !note;
       document.getElementById("estimateBarRange").textContent = rangeText;
       const summary = answersSummary();
       const summaryNode = document.getElementById("estimateSummary");
@@ -684,13 +834,13 @@
       summaryNode.hidden = !summary;
       // The drawing set beside the price follows the chosen scope.
       document.getElementById("planSet").dataset.scope = document.getElementById("scope").value;
-      document.getElementById("basePrice").textContent = `${formatUsd(estimate.baseLow)} - ${formatUsd(estimate.baseHigh)}`;
+      document.getElementById("basePrice").textContent = estimate.mode === "full" ? `${formatUsd(estimate.baseLow)} - ${formatUsd(estimate.baseHigh)}` : "\u2014";
       document.getElementById("locationFactor").textContent = `x${(estimate.stateFactor * estimate.marketFactor).toFixed(2)}`;
       document.getElementById("complexityFactor").textContent = `x${(estimate.permitFactor * estimate.coordinationFactor * estimate.reviewFactor).toFixed(2)}`;
       document.getElementById("scopeTimelineFactor").textContent = `x${(estimate.scopeFactor * estimate.timelineFactor).toFixed(2)}`;
 
-      document.getElementById("estimateLow").value = estimate.low;
-      document.getElementById("estimateHigh").value = estimate.high;
+      document.getElementById("estimateLow").value = estimate.mode === "full" ? estimate.low : "";
+      document.getElementById("estimateHigh").value = estimate.mode === "full" ? estimate.high : "";
       document.getElementById("sourcePage").value = window.location.href;
       document.getElementById("submittedAt").value = new Date().toISOString();
       document.getElementById("userAgent").value = navigator.userAgent;
@@ -713,8 +863,7 @@
 
     function clearEstimateForm() {
       form.reset();
-      updateScopeOptions();
-      renderEstimate();
+      applyCategory();
       syncAllActiveCards();
       setMessage("", "");
       if (wizardController) wizardController.reset();
@@ -759,13 +908,16 @@
 
     function updateScopeOptions() {
       const selectedProjectType = projectTypeSelect.value;
-      const allowedScopes = availableScopeCards;
+      const fixedScope = fixedScopeTypes.has(selectedProjectType);
+      const allowedScopes = fixedScope ? [] : availableScopeCards;
       const previousScope = scopeSelect.value;
+      const scopeStep = document.querySelector('[data-step="scope"]');
+      if (scopeStep) scopeStep.dataset.skip = fixedScope ? "1" : "";
 
       scopeSelect.innerHTML = "";
       const defaultOption = document.createElement("option");
       defaultOption.value = "";
-      defaultOption.textContent = allowedScopes.length ? "Select scope" : "Select project type first";
+      defaultOption.textContent = "Select scope";
       scopeSelect.appendChild(defaultOption);
 
       allowedScopes.forEach((scopeKey) => {
@@ -774,12 +926,15 @@
         option.textContent = scopeOptions[scopeKey];
         scopeSelect.appendChild(option);
       });
-      const unsureOption = document.createElement("option");
-      unsureOption.value = "not-sure";
-      unsureOption.textContent = scopeOptions["not-sure"];
-      scopeSelect.appendChild(unsureOption);
+      const extraScope = fixedScope ? "per-type" : "not-sure";
+      const extraOption = document.createElement("option");
+      extraOption.value = extraScope;
+      extraOption.textContent = scopeOptions[extraScope];
+      scopeSelect.appendChild(extraOption);
 
-      if (allowedScopes.includes(previousScope) || previousScope === "not-sure") {
+      if (fixedScope) {
+        scopeSelect.value = "per-type";
+      } else if (allowedScopes.includes(previousScope) || previousScope === "not-sure") {
         scopeSelect.value = previousScope;
       } else {
         scopeSelect.value = "";
@@ -815,6 +970,16 @@
     projectTypeSelect.addEventListener("change", () => {
       updateScopeOptions();
       renderEstimate();
+    });
+    Object.entries(projectCategories).forEach(([key, category]) => {
+      const option = document.createElement("option");
+      option.value = key;
+      option.textContent = category.title;
+      categorySelect.appendChild(option);
+    });
+    categorySelect.addEventListener("change", () => {
+      syncActiveCardsForInput("projectCategory");
+      applyCategory();
     });
 
     form.addEventListener("submit", async (event) => {
@@ -891,19 +1056,14 @@
 
     function initWizard() {
       const steps = Array.from(form.querySelectorAll(".step-section"));
-      const stepLabels = [
-        "Project Type",
-        "Square Footage & Location",
-        "Design Scope",
-        "Timeline",
-        "Contact Info"
-      ];
       const progressText = document.getElementById("wizardProgressText");
-      const segments = Array.from(document.querySelectorAll("#wizardProgress i"));
+      const progressBar = document.getElementById("wizardProgress");
       const backBtn = document.getElementById("wizardBack");
       const nextBtn = document.getElementById("wizardNext");
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-      let current = 0;
+      // Steps that don't apply (scope, for single-service types) are marked data-skip.
+      const visibleSteps = () => steps.filter((step) => !step.dataset.skip);
+      let current = steps[0];
 
       function stepIsValid(step) {
         const fields = Array.from(step.querySelectorAll("input[required], select[required], textarea[required]"));
@@ -916,29 +1076,31 @@
         return true;
       }
 
-      function showStep(index, moveFocus) {
-        const direction = index >= current ? "fwd" : "back";
-        steps.forEach((step, i) => { step.hidden = i !== index; });
+      function showStep(target, moveFocus) {
+        const list = visibleSteps();
+        const index = list.indexOf(target);
+        const direction = index >= list.indexOf(current) ? "fwd" : "back";
+        steps.forEach((step) => { step.hidden = step !== target; });
         if (moveFocus && !reduceMotion.matches) {
-          const step = steps[index];
-          step.classList.remove("is-entering");
-          void step.offsetWidth; // restart the animation
-          step.dataset.dir = direction;
-          step.classList.add("is-entering");
-          step.addEventListener("animationend", () => step.classList.remove("is-entering"), { once: true });
+          target.classList.remove("is-entering");
+          void target.offsetWidth; // restart the animation
+          target.dataset.dir = direction;
+          target.classList.add("is-entering");
+          target.addEventListener("animationend", () => target.classList.remove("is-entering"), { once: true });
         }
-        current = index;
+        current = target;
 
-        progressText.innerHTML = `<b>Step ${index + 1} of ${steps.length}</b> &mdash; ${stepLabels[index]}`;
-        segments.forEach((seg, i) => seg.classList.toggle("on", i <= index));
+        progressText.innerHTML = `<b>Step ${index + 1} of ${list.length}</b> &mdash; ${target.dataset.label}`;
+        progressBar.style.setProperty("--pe-steps", list.length);
+        progressBar.innerHTML = list.map((_, i) => `<i${i <= index ? ' class="on"' : ""}></i>`).join("");
 
         backBtn.classList.toggle("is-invisible", index === 0);
-        nextBtn.hidden = index === steps.length - 1;
-        submitBtn.hidden = index !== steps.length - 1;
+        nextBtn.hidden = index === list.length - 1;
+        submitBtn.hidden = index !== list.length - 1;
 
         if (!moveFocus) return;
         // Text steps focus their first field; card steps focus the question.
-        const focusTarget = steps[index].querySelector("input:not(.hp-field):not([type=hidden])") || steps[index].querySelector(".pe-q");
+        const focusTarget = target.querySelector("input:not(.hp-field):not([type=hidden])") || target.querySelector(".pe-q");
         if (focusTarget) focusTarget.focus({ preventScroll: true });
 
         const rect = form.getBoundingClientRect();
@@ -948,12 +1110,16 @@
       }
 
       nextBtn.addEventListener("click", () => {
-        if (!stepIsValid(steps[current])) return;
-        if (current < steps.length - 1) showStep(current + 1, true);
+        if (!stepIsValid(current)) return;
+        const list = visibleSteps();
+        const index = list.indexOf(current);
+        if (index < list.length - 1) showStep(list[index + 1], true);
       });
 
       backBtn.addEventListener("click", () => {
-        if (current > 0) showStep(current - 1, true);
+        const list = visibleSteps();
+        const index = list.indexOf(current);
+        if (index > 0) showStep(list[index - 1], true);
       });
 
       // Picking a card with the mouse or a tap moves on by itself after a beat,
@@ -965,21 +1131,24 @@
         const step = card.closest(".step-section");
         clearTimeout(advanceTimer);
         advanceTimer = setTimeout(() => {
-          if (steps[current] !== step || current >= steps.length - 1) return;
-          if (stepIsValid(step)) showStep(current + 1, true);
+          const list = visibleSteps();
+          const index = list.indexOf(step);
+          if (current !== step || index < 0 || index >= list.length - 1) return;
+          if (stepIsValid(step)) showStep(list[index + 1], true);
         }, 320);
       });
 
       // Enter in a text field means "Next" until the last step.
       form.addEventListener("keydown", (event) => {
-        if (event.key !== "Enter" || event.target.tagName !== "INPUT" || current >= steps.length - 1) return;
+        const list = visibleSteps();
+        if (event.key !== "Enter" || event.target.tagName !== "INPUT" || current === list[list.length - 1]) return;
         event.preventDefault();
         nextBtn.click();
       });
 
-      showStep(0, false);
+      showStep(steps[0], false);
 
-      return { reset: () => showStep(0, true) };
+      return { reset: () => showStep(steps[0], true) };
     }
 
     // Phones: show the slim range bar only while the full estimate is out of view.
