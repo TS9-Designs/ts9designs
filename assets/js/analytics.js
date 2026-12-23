@@ -8,6 +8,11 @@
  * It carries its own destinations, the GA4 stream G-5EF8FS2WDW among them,
  * so the page loads the tag and Google applies its configuration.
  *
+ * Nothing is measured on a local copy of the site (localhost, 127.0.0.1) or on
+ * a device the team has marked as its own, so testing and the team's own visits
+ * stay out of the numbers. Visit any page with ?ts9_internal=1 once on a device
+ * to mark it, or ?ts9_internal=0 to unmark it.
+ *
  * It also records the actions that matter, in both GA and Meta:
  *   - a contact or estimate request sent  GA generate_lead   Meta Lead
  *   - a newsletter sign-up                GA sign_up         Meta NewsletterSignup
@@ -36,6 +41,21 @@
 
   var state = 'waiting'; // waiting | on | off
   var pending = [];
+
+  // Local copies of the site and devices the team has marked as its own.
+  var INTERNAL_KEY = 'ts9_internal';
+  function isInternal() {
+    try {
+      var flag = new URLSearchParams(location.search).get(INTERNAL_KEY);
+      if (flag === '1') localStorage.setItem(INTERNAL_KEY, '1');
+      else if (flag === '0') localStorage.removeItem(INTERNAL_KEY);
+      if (localStorage.getItem(INTERNAL_KEY) === '1') return true;
+    } catch (e) { /* storage blocked: fall through to the address check */ }
+    var h = location.hostname;
+    return h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '::1' || /\.localhost$/.test(h);
+  }
+  // Read once, as the page loads, so a ?ts9_internal link sets or clears the mark even if cookies are declined.
+  var internal = isInternal();
 
   // Each tool has a small queue that exists right away, so nothing recorded
   // before its script arrives is lost; the scripts themselves load later, one
@@ -155,7 +175,7 @@
   }
 
   window.TS9_CONSENT.onDecision(function (granted) {
-    if (!granted) { state = 'off'; pending = []; return; }
+    if (!granted || internal) { state = 'off'; pending = []; return; }
     state = 'on';
     queueGoogle();
     queueMeta();
