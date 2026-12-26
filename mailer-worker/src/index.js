@@ -6,6 +6,7 @@ import {
   renderNewsletterEmail,
   renderNewsletterConfirm
 } from "./templates.js";
+import { cleanCameFrom } from "./came-from.js";
 
 // Server-side floor for the client's own 1500ms honeypot-timing check.
 // Kept a bit lower to tolerate clock skew / slow connections.
@@ -47,6 +48,8 @@ export default {
 
     const { formType, hp, renderedAt, sourcePage } = body || {};
     const fields = sanitizeFields(body && body.fields);
+    // How the visitor reached the site, when their browser noted it (ts9-mailer.js).
+    const cameFrom = cleanCameFrom(body && body.cameFrom);
 
     // Bot checks: honeypot filled, or submitted faster than a human could.
     // Fail silently with a fake success so bots don't learn to adapt.
@@ -80,15 +83,15 @@ export default {
     let autoReply;
     switch (formType) {
       case "newsletter":
-        notify = renderNewsletterEmail(fields, sourcePage);
+        notify = renderNewsletterEmail(fields, sourcePage, cameFrom);
         autoReply = renderNewsletterConfirm(fields);
         break;
       case "contact":
-        notify = renderLeadEmail(fields, sourcePage);
+        notify = renderLeadEmail(fields, sourcePage, cameFrom);
         autoReply = renderLeadConfirm(fields);
         break;
       case "estimate":
-        notify = renderEstimateEmail(fields, sourcePage);
+        notify = renderEstimateEmail(fields, sourcePage, cameFrom);
         autoReply = renderEstimateAutoReply(fields);
         break;
       default:
@@ -131,7 +134,7 @@ export default {
     // Contact and estimate requests also become cards in the lead tracker.
     // Newsletter sign-ups are not leads.
     if (env.TRACKER_INTAKE_SECRET && formType !== "newsletter") {
-      ctx.waitUntil(addToTracker(env, formType, fields, email)
+      ctx.waitUntil(addToTracker(env, formType, fields, email, cameFrom)
         .then(() => console.log(`Tracker lead added: ${formType}`))
         .catch((err) => console.error("Tracker lead failed:", err)));
     }
@@ -152,7 +155,8 @@ export default {
 };
 
 // One card per person, per form, per day, so a double submit doesn't make two.
-async function addToTracker(env, formType, fields, email) {
+// cameFrom (or null) lets the tracker say where the lead came from.
+async function addToTracker(env, formType, fields, email, cameFrom) {
   const address = email.toLowerCase();
   const name = fields.name && fields.name !== "Website Lead" ? fields.name : address;
   const asked = [
@@ -175,7 +179,8 @@ async function addToTracker(env, formType, fields, email) {
       size: fields.approxSize || fields.squareFootage,
       location: fields.location || [fields.city, fields.state].filter(Boolean).join(", "),
       start: fields.timeline,
-      scope: asked
+      scope: asked,
+      cameFrom: cameFrom || undefined
     })
   });
   if (!res.ok) throw new Error(`Tracker error ${res.status}: ${(await res.text().catch(() => "")).slice(0, 200)}`);
