@@ -83,4 +83,12 @@ When `TRACKER_INTAKE_SECRET` is set, each contact and estimate request is also
 added to the lead tracker with the source "Website". Newsletter sign-ups are
 not. A tracker failure is logged and never shown to the visitor.
 
+Each form also carries `cameFrom` when the visitor's browser noted how they
+reached the site (`assets/js/ts9-mailer.js`; nothing is noted for visitors who
+decline cookies): the referring site's host, the landing page, any `utm_` tags
+and the name of an ad or email click id, for the first arrival and the latest
+one through a link. `src/came-from.js` cleans it, the notification emails show
+it as "Came from" and "First visit", and it goes to the tracker, which sorts it
+into a channel (Google, Email, ...). It is never sent to Meta or Mailchimp.
+
     wrangler secret put TRACKER_INTAKE_SECRET   # same value as WEBSITE_INTAKE_SECRET in the tracker's Netlify settings

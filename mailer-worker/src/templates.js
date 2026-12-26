@@ -1,3 +1,5 @@
+import { cameFromRows } from "./came-from.js";
+
 const BRAND = {
   dark: "#0f172a",
   gold: "#d5a80f",
@@ -164,7 +166,7 @@ function rangeBox(text) {
 // the full contact.html form (adds phone, location, budget). Missing fields
 // are simply omitted.
 // ---------------------------------------------------------------------------
-export function renderLeadEmail(fields, sourcePage) {
+export function renderLeadEmail(fields, sourcePage, cameFrom) {
   const bodyHtml =
     fieldList([
       ["Name", fields.name],
@@ -177,6 +179,7 @@ export function renderLeadEmail(fields, sourcePage) {
       ["Budget", fields.budget]
     ]) +
     messageBlock(fields.message) +
+    fieldList(cameFromRows(cameFrom)) +
     ctaButton(mailtoHref(fields.email), `Reply to ${escapeHtml(firstName(fields.name))}`);
 
   return {
@@ -212,7 +215,7 @@ export function renderLeadConfirm(fields) {
 // ---------------------------------------------------------------------------
 // Permit-ready estimate
 // ---------------------------------------------------------------------------
-export function renderEstimateEmail(fields, sourcePage) {
+export function renderEstimateEmail(fields, sourcePage, cameFrom) {
   const bodyHtml =
     fieldList([
       ["Name", fields.name],
@@ -223,7 +226,8 @@ export function renderEstimateEmail(fields, sourcePage) {
       ["State / City", [fields.state, fields.city].filter(Boolean).join(" — ")],
       ["Scope", fields.scope],
       ["Timeline", fields.timeline],
-      ["Estimate Range", rangeText(fields) + (fields.estimateOversize ? " (larger than the standard range covers)" : "")]
+      ["Estimate Range", rangeText(fields) + (fields.estimateOversize ? " (larger than the standard range covers)" : "")],
+      ...cameFromRows(cameFrom)
     ]) +
     ctaButton(mailtoHref(fields.email), `Reply to ${escapeHtml(firstName(fields.name))}`);
 
@@ -264,8 +268,8 @@ export function renderEstimateAutoReply(fields) {
 // ---------------------------------------------------------------------------
 // Newsletter
 // ---------------------------------------------------------------------------
-export function renderNewsletterEmail(fields, sourcePage) {
-  const bodyHtml = fieldList([["Email", fields.email]]);
+export function renderNewsletterEmail(fields, sourcePage, cameFrom) {
+  const bodyHtml = fieldList([["Email", fields.email], ...cameFromRows(cameFrom, { quiet: true })]);
   return {
     subject: "New Newsletter Subscriber",
     html: wrapEmail({

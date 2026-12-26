@@ -22,6 +22,8 @@ function TS9_sendMail(formType, fields, opts) {
   // Set by analytics.js only when the visitor accepted cookies: lets the
   // Worker report the same event to Meta server-side (Conversions API).
   if (opts.meta) payload.meta = opts.meta;
+  // How the visitor reached the site, for the lead tracker (see below).
+  if (TS9_cameFrom) payload.cameFrom = { first: TS9_cameFrom.first, last: TS9_cameFrom.last };
 
   return TS9_turnstileToken(formType).then(function (token) {
     if (token) payload.turnstileToken = token;
@@ -102,5 +104,76 @@ function TS9_turnstileToken(action) {
 document.addEventListener('focusin', function (e) {
   if (window.TS9_TURNSTILE_SITEKEY && e.target.closest && e.target.closest('form')) TS9_loadTurnstile().catch(function () {});
 });
+
+/**
+ * How this visitor reached the site, sent with each form so the lead tracker
+ * can say where a lead came from. Each arrival from outside the site is noted:
+ * the referring site's host name only (no path), the page they landed on (no
+ * query string), any utm_ campaign tags on the link, and the name (never the
+ * value) of an ad or email click id. "first" is the first arrival; "last" is
+ * the latest one that came through a link, so a later visit by typed address
+ * or bookmark keeps the link that brought them.
+ *
+ * Kept in this browser only, until 90 days pass with no visit, and sent only
+ * with a form the visitor sends. Like the trackers in analytics.js, nothing is
+ * noted for visitors who decline cookies or send Global Privacy Control, and
+ * declining clears what was kept.
+ */
+var TS9_CAME_FROM_KEY = 'ts9_came_from';
+var TS9_CAME_FROM_KEEP_MS = 90 * 24 * 60 * 60 * 1000;
+var TS9_CLICK_IDS = ['gclid', 'gbraid', 'wbraid', 'dclid', 'msclkid', 'fbclid', 'ttclid', 'li_fat_id', 'twclid', 'mc_cid'];
+var TS9_cameFrom = null;
+
+function TS9_noteArrival() {
+  var now = Date.now();
+  var saved = null;
+  try {
+    saved = JSON.parse(localStorage.getItem(TS9_CAME_FROM_KEY));
+    var usable = saved && saved.first && saved.last && typeof saved.seen === 'number' && now - saved.seen < TS9_CAME_FROM_KEEP_MS;
+    if (!usable) saved = null;
+  } catch (e) { saved = null; }
+
+  var ref = '';
+  try { if (document.referrer) ref = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+  var ownSite = ref === location.hostname || ref === 'ts9designs.com' || /\.ts9designs\.com$/.test(ref);
+  if (ownSite) ref = '';
+
+  var params = new URLSearchParams(location.search);
+  var utm = {};
+  ['source', 'medium', 'campaign', 'term', 'content'].forEach(function (k) {
+    var v = (params.get('utm_' + k) || '').trim();
+    if (v) utm[k] = v.slice(0, 100);
+  });
+  var click = '';
+  TS9_CLICK_IDS.forEach(function (name) { if (!click && params.has(name)) click = name; });
+  var tagged = !!click || Object.keys(utm).length > 0;
+
+  // Moving from one page of the site to another is not an arrival.
+  if (ownSite && !tagged) return saved;
+
+  var touch = { ref: ref.slice(0, 100), page: location.pathname.slice(0, 200), at: now };
+  if (Object.keys(utm).length) touch.utm = utm;
+  if (click) touch.click = click;
+
+  var record = saved;
+  if (!record) record = { first: touch, last: touch, seen: now };
+  else {
+    if (ref || tagged) record.last = touch;
+    record.seen = now;
+  }
+  try { localStorage.setItem(TS9_CAME_FROM_KEY, JSON.stringify(record)); } catch (e) {}
+  return record;
+}
+
+if (window.TS9_CONSENT) {
+  window.TS9_CONSENT.onDecision(function (granted) {
+    if (granted) {
+      TS9_cameFrom = TS9_noteArrival();
+    } else {
+      TS9_cameFrom = null;
+      try { localStorage.removeItem(TS9_CAME_FROM_KEY); } catch (e) {}
+    }
+  });
+}
 
 window.TS9_sendMail = TS9_sendMail;
