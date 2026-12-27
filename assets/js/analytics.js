@@ -1,7 +1,9 @@
 /**
  * Site analytics, one file on every page. Unless the visitor has declined
  * cookies or sends Global Privacy Control (cookie-consent.js), this loads the Google tag, Microsoft Clarity, the Meta Pixel and Mailchimp's
- * site script (which shows the Mailchimp popup sign-up form).
+ * site script (which shows the Mailchimp popup sign-up form). The pop-up stays
+ * off the estimator and contact pages (NO_POPUP), so it never covers someone
+ * who is already asking for a price or writing to us.
  *
  * The Google tag (AW-11480937225) is the combined tag Google Analytics gives
  * for this site's web stream (Admin > Data streams > View tag instructions).
@@ -28,6 +30,10 @@
   var CLARITY_ID = 'offy18fm86';
   var PIXEL_ID = '716800377403198';
   var MAILCHIMP_SRC = 'https://chimpstatic.com/mcjs-connected/js/users/917b146be904b4721308c650a/538b9484670cd508dfdf2b5de.js';
+
+  // Pages where Mailchimp's script, and so its pop-up, never loads. Paths are
+  // compared without ".html" or a trailing slash.
+  var NO_POPUP = ['/permit-estimate', '/contact'];
 
   // How long after the page has loaded the measuring scripts start.
   var AFTER_LOAD_MS = 2000;
@@ -100,6 +106,10 @@
     s.id = 'mcjs';
     return s;
   }
+  function popupAllowed() {
+    var path = location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '');
+    return NO_POPUP.indexOf(path) === -1;
+  }
 
   function whenIdle(fn) {
     if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout: 2000 });
@@ -125,7 +135,7 @@
 
   // Google, Meta and Clarity start a moment after the page has finished, or
   // at the visitor's first scroll, tap or key press if that comes sooner.
-  // Mailchimp waits for that first action.
+  // Mailchimp waits for that first action, and skips the NO_POPUP pages.
   function start() {
     var begun = false, TOUCHES = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
     function measure() {
@@ -138,7 +148,7 @@
       if (e.type === 'scroll' && e.target !== document) return;
       TOUCHES.forEach(function (t) { window.removeEventListener(t, touched, true); });
       measure();
-      enqueue([loadMailchimp]);
+      if (popupAllowed()) enqueue([loadMailchimp]);
     }
     TOUCHES.forEach(function (t) { window.addEventListener(t, touched, { capture: true, passive: true }); });
     function afterLoad() { setTimeout(measure, AFTER_LOAD_MS); }

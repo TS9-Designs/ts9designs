@@ -23,6 +23,10 @@
  * reopens the notice, as does TS9_CONSENT.open(). Declining saves the choice,
  * removes the tracker cookies and reloads the page so trackers stay off;
  * turning them back on also reloads.
+ *
+ * On phones (480px wide or less) the notice is a slim bar along the bottom
+ * edge with a shorter message, so it never hides the first screen; wider
+ * screens get the card.
  */
 (function () {
   var STORAGE_KEY = 'ts9_cookie_consent';
@@ -127,7 +131,20 @@
       '.ts9-cookie-btn--accept:hover{background:#d5a80f;color:#0f172a;}',
       '.ts9-cookie-btn--decline{background:#ffffff;color:#334155;border:1px solid #cbd5e1;}',
       '.ts9-cookie-btn--decline:hover{border-color:#0f172a;color:#0f172a;}',
-      '@media (max-width:480px){.ts9-cookie-banner{left:0.75rem;right:0.75rem;bottom:0.75rem;width:auto;}}'
+      '.ts9-cookie-banner__short{display:none;}',
+      // Phones: a slim bar along the bottom edge, with the short message.
+      '@media (max-width:480px){',
+      '.ts9-cookie-banner{left:0;right:0;bottom:0;width:auto;display:flex;align-items:center;gap:12px;',
+      'border:0;border-top:1px solid #e2e8f0;border-radius:0;box-shadow:0 -6px 20px rgba(15,23,42,0.06);',
+      'padding:10px 16px calc(10px + env(safe-area-inset-bottom, 0px));}',
+      '.ts9-cookie-banner__icon{display:none;}',
+      '.ts9-cookie-banner__text{flex:1 1 auto;min-width:0;margin:0;font-size:0.8rem;line-height:1.45;}',
+      '.ts9-cookie-banner__text a{white-space:nowrap;}',
+      '.ts9-cookie-banner__long{display:none;}',
+      '.ts9-cookie-banner__short{display:inline;}',
+      '.ts9-cookie-banner__actions{flex:0 0 auto;gap:8px;}',
+      '.ts9-cookie-btn{flex:0 0 auto;min-height:44px;padding:0 14px;}',
+      '}'
     ].join('');
     document.head.appendChild(style);
   }
@@ -152,8 +169,13 @@
         '</svg>' +
       '</div>' +
       '<p class="ts9-cookie-banner__text">' +
-        'We use cookies to understand how visitors use this site and to measure our ads. ' +
-        'You can decline at any time. See our <a href="/privacypolicy.html">Privacy Policy</a> for details.' +
+        '<span class="ts9-cookie-banner__long">' +
+          'We use cookies to understand how visitors use this site and to measure our ads. ' +
+          'You can decline at any time. See our <a href="/privacypolicy.html">Privacy Policy</a> for details.' +
+        '</span>' +
+        '<span class="ts9-cookie-banner__short">' +
+          'We use cookies for analytics and ads. <a href="/privacypolicy.html">Privacy Policy</a>' +
+        '</span>' +
       '</p>' +
       '<div class="ts9-cookie-banner__actions">' +
         '<button type="button" class="ts9-cookie-btn ts9-cookie-btn--decline" id="ts9CookieDecline">Decline</button>' +
