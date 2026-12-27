@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/assets/js/cookie-consent.js?v=20261128" defer></script><script src="/assets/js/analytics.js?v=20261223" defer></script>
+  <script src="/assets/js/cookie-consent.js?v=20261227" defer></script><script src="/assets/js/analytics.js?v=20261227" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Where We Work: Permit Drawings in 17 States - ts9designs</title>
-  <meta name="description" content="ts9designs draws stamped and sealed permit drawings in 17 states and Washington, DC. Plans from $0.45/sq ft, most in 4-10 days.">
+  <title>Permit Drawings, Stamped and Priced Upfront - ts9designs</title>
+  <meta name="description" content="Stamped building design, structural, MEP and fire protection drawings for your building permit in 17 states. See what's included, prices and turnaround.">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
@@ -15,12 +15,12 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ts9designs">
   <meta property="og:url" content="https://www.ts9designs.com/permit-drawings/">
-  <meta property="og:title" content="Where We Work: Permit Drawings in 17 States - ts9designs">
-  <meta property="og:description" content="ts9designs draws stamped and sealed permit drawings in 17 states and Washington, DC. Plans from $0.45/sq ft, most in 4-10 days.">
+  <meta property="og:title" content="Permit Drawings, Stamped and Priced Upfront - ts9designs">
+  <meta property="og:description" content="Stamped building design, structural, MEP and fire protection drawings for your building permit in 17 states. See what's included, prices and turnaround.">
   <meta property="og:image" content="https://www.ts9designs.com/assets/images/share/site.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Where We Work: Permit Drawings in 17 States - ts9designs">
-  <meta name="twitter:description" content="ts9designs draws stamped and sealed permit drawings in 17 states and Washington, DC. Plans from $0.45/sq ft, most in 4-10 days.">
+  <meta name="twitter:title" content="Permit Drawings, Stamped and Priced Upfront - ts9designs">
+  <meta name="twitter:description" content="Stamped building design, structural, MEP and fire protection drawings for your building permit in 17 states. See what's included, prices and turnaround.">
   <meta name="twitter:image" content="https://www.ts9designs.com/assets/images/share/site.jpg">
   <link rel="preload" href="/assets/partials/header.html?v=20261119" as="fetch" crossorigin="anonymous">
   <link rel="preload" href="/assets/partials/footer.partial?v=20261130b" as="fetch" crossorigin="anonymous">
@@ -35,9 +35,80 @@
     .container { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-5); }
     @media (min-width: 768px) { .container { padding: 0 var(--space-6); } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    .lg-lede + .lg-lede { margin-top: var(--space-3); }
+    /* Price table: hairline rows to match .lg-prose lists (as in the cost guide) */
+    .lg-prose { min-width: 0; }
+    .lg-table-wrap { margin: var(--space-3) 0 0; overflow-x: auto; }
+    .lg-table { width: 100%; border-collapse: collapse; border-top: 1px solid #e6ebf1; font-size: 0.9375rem; line-height: 1.5; }
+    .lg-table th, .lg-table td { padding: 10px var(--space-4) 10px 0; border-bottom: 1px solid #e6ebf1; text-align: left; vertical-align: top; }
+    .lg-table th:last-child, .lg-table td:last-child { padding-right: 0; }
+    .lg-table thead th { color: #64748b; font-size: 0.8125rem; font-weight: 600; }
+    .lg-table tbody th { font-weight: 400; }
+    .lg-table td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    /* Ordering steps: the hairline list, numbered */
+    .lg-prose ol { margin: var(--space-3) 0 0; padding: 0; list-style: none; border-top: 1px solid #e6ebf1; counter-reset: step; }
+    .lg-prose ol li { position: relative; padding-left: 1.75rem; counter-increment: step; }
+    .lg-prose ol li::before { content: counter(step) "."; position: absolute; left: 0; top: 10px; color: var(--brand-navy); font-weight: 600; font-variant-numeric: tabular-nums; }
+    /* Questions: a heading and an answer each */
+    .lg-prose h3 { margin: var(--space-6) 0 0; color: var(--brand-navy); font-size: var(--font-size-md); line-height: 1.45; font-weight: 600; }
+    .lg-prose h2 + h3 { margin-top: var(--space-4); }
+    .lg-prose h3 + p { margin-top: var(--space-2); }
   </style>
   <link rel="stylesheet" href="/assets/css/site-footer.css?v=20261120" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="/assets/css/legal.css?v=20261120">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Permit drawings",
+    "serviceType": "Permit drawings: building design, structural, MEP and fire protection",
+    "description": "Stamped permit drawings for homes and commercial spaces in 17 states: building design, structural, mechanical, electrical, plumbing and fire protection. Most sets are ready in 4 to 10 days. Larger buildings start at $0.45 per square foot, and build-outs and homes have fixed price ranges.",
+    "url": "https://www.ts9designs.com/permit-drawings/",
+    "areaServed": [
+      { "@type": "State", "name": "Arizona" },
+      { "@type": "State", "name": "California" },
+      { "@type": "AdministrativeArea", "name": "Washington, DC" },
+      { "@type": "State", "name": "Florida" },
+      { "@type": "State", "name": "Georgia" },
+      { "@type": "State", "name": "Illinois" },
+      { "@type": "State", "name": "Maryland" },
+      { "@type": "State", "name": "North Carolina" },
+      { "@type": "State", "name": "New Jersey" },
+      { "@type": "State", "name": "Nevada" },
+      { "@type": "State", "name": "New York" },
+      { "@type": "State", "name": "Ohio" },
+      { "@type": "State", "name": "Pennsylvania" },
+      { "@type": "State", "name": "Tennessee" },
+      { "@type": "State", "name": "Texas" },
+      { "@type": "State", "name": "Virginia" },
+      { "@type": "State", "name": "Washington" }
+    ],
+    "provider": { "@type": "Organization", "@id": "https://www.ts9designs.com/#organization", "name": "ts9designs", "url": "https://www.ts9designs.com/", "telephone": "+1-215-436-7333" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "What drawings are required for a building permit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on the project and the city. A home addition usually needs a site plan, floor plans, elevations, sections and structural details. A store or restaurant build-out usually adds mechanical, electrical and plumbing sheets, and often fire alarm or sprinkler plans." }
+    }, {
+      "@type": "Question",
+      "name": "Can I draw my own plans for a permit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Some cities let homeowners draw simple home projects. Commercial work, and changes to a building's structure or its mechanical, electrical or plumbing systems, usually need drawings stamped by a licensed professional. Ask your building department first." }
+    }, {
+      "@type": "Question",
+      "name": "Do permit drawings need a stamp?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Often. Many cities require an engineer's seal on structural and MEP sheets for commercial work, and some ask for one on homes. Every ts9designs price includes the stamps your project needs." }
+    }, {
+      "@type": "Question",
+      "name": "Are permit drawings the same as construction drawings?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not quite. Permit drawings show what the city needs to approve the work. Construction drawings add the detail a builder works from." }
+    }]
+  }
+  </script>
 </head>
 <body>
     <!-- Header -->
@@ -47,17 +118,82 @@
       <section class="lg-sec" aria-labelledby="lg-title">
         <div class="container">
           <p class="lg-cap">Where we work</p>
-          <h1 class="lg-h1" id="lg-title">Permit drawings in <em>17 states</em></h1>
-          <p class="lg-lede">We draw stamped and sealed permit drawings for homes and commercial spaces in the states below, all done remotely. Plans start at $0.45/sq ft and most take 4&ndash;10 days.</p>
-          <span class="lg-updated">Last Updated: November 2026</span>
+          <h1 class="lg-h1" id="lg-title">Permit drawings for homes and businesses in <em>17 states</em></h1>
+          <p class="lg-lede">Permit drawings are the plans your city or county reviews before it issues a building permit. ts9designs draws them for homes and commercial spaces in 17 states. A set can cover building design, structural, mechanical, electrical, plumbing and fire protection, stamped where your city requires it.</p>
+          <p class="lg-lede">Most sets are ready in 4 to 10 days. Larger buildings start at $0.45 per square foot, and build-outs and homes have fixed price ranges.</p>
+          <span class="lg-updated">Last Updated: December 2026</span>
         </div>
       </section>
 
       <section class="lg-sec">
         <div class="container lg-body">
+          <nav class="lg-toc cs-toc" aria-label="On this page">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#whats-in-a-set">What's in a permit set</a></li>
+              <li><a href="#cost">What permit drawings cost</a></li>
+              <li><a href="#timing">How long it takes</a></li>
+              <li><a href="#ordering">How ordering works</a></li>
+              <li><a href="#states">Where we work</a></li>
+              <li><a href="#questions">Questions people ask</a></li>
+              <li><a href="#need-a-price">Need a price?</a></li>
+            </ol>
+          </nav>
           <div class="lg-prose">
+            <section id="whats-in-a-set" aria-labelledby="whats-in-a-set-h">
+              <h2 id="whats-in-a-set-h">What's in a permit set</h2>
+              <p>Your building department's checklist decides which sheets you need. A ts9designs set can include:</p>
+              <ul>
+                <li><strong>Site plan:</strong> where the building or addition sits on the lot.</li>
+                <li><strong>Building design:</strong> floor plans, elevations and sections, with the code notes reviewers look for.</li>
+                <li><strong>Structural:</strong> foundations, framing, beams and the calculations behind them.</li>
+                <li><strong>Mechanical:</strong> heating, cooling, ventilation, exhaust and kitchen hoods.</li>
+                <li><strong>Electrical:</strong> panel and load calculations, lighting, outlets and equipment circuits.</li>
+                <li><strong>Plumbing:</strong> fixtures, water supply, drainage and gas.</li>
+                <li><strong>Fire protection:</strong> fire alarm and sprinkler plans, where required.</li>
+                <li><strong>Energy:</strong> energy code forms.</li>
+              </ul>
+              <p>Civil plans aren't included. We can refer civil partners in Texas, Arizona and Florida.</p>
+            </section>
+
+            <section id="cost" aria-labelledby="cost-h">
+              <h2 id="cost-h">What permit drawings cost</h2>
+              <div class="lg-table-wrap">
+                <table class="lg-table">
+                  <thead>
+                    <tr><th scope="col">Project</th><th scope="col">Price, stamps included</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">Restaurant build-out, full set</th><td>$4,900 – $10,500</td></tr>
+                    <tr><th scope="row">Restaurant build-out, MEP only</th><td>$2,100 – $3,500</td></tr>
+                    <tr><th scope="row">Retail, salon or office build-out, full set</th><td>$4,200 – $8,400</td></tr>
+                    <tr><th scope="row">Single-family home</th><td>$4,900 – $9,100</td></tr>
+                    <tr><th scope="row">Duplex, triplex or fourplex</th><td>$6,300 – $11,900</td></tr>
+                    <tr><th scope="row">Warehouse, ground-up</th><td>$0.49 – $0.77 per sq ft</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Prices run higher in some states and cities. Expedited adds 12% and rush adds 25%. See every project type in <a href="/guides/permit-drawing-cost.html">How much permit drawings cost</a>, or get your number from the <a href="/permit-estimate.html">estimator</a>.</p>
+            </section>
+
+            <section id="timing" aria-labelledby="timing-h">
+              <h2 id="timing-h">How long it takes</h2>
+              <p>Most sets are ready in 4 to 10 days once we have what we need. Your city's review time comes after that and varies by city.</p>
+            </section>
+
+            <section id="ordering" aria-labelledby="ordering-h">
+              <h2 id="ordering-h">How ordering works</h2>
+              <ol>
+                <li>Get a price range from the <a href="/permit-estimate.html">estimator</a>, or <a href="https://cal.com/ts9designs/discoverycall" target="_blank" rel="noopener">book a free 15-minute call</a>.</li>
+                <li>Send what you have: the address, square footage, photos or existing plans, and any comments from the city.</li>
+                <li>We draw the set and go over it with you on a review call.</li>
+                <li>You get the stamped set to submit. If the city sends comments, we revise the drawings.</li>
+              </ol>
+            </section>
+
             <section id="states" aria-labelledby="states-h">
-              <h2 id="states-h">States we cover</h2>
+              <h2 id="states-h">Where we work</h2>
+              <p>We work in 17 states. Pick yours to see its codes and what reviewers there check.</p>
               <ul>
                 <li><a href="/permit-drawings/arizona.html">Arizona</a></li>
                 <li><a href="/permit-drawings/california.html">California</a></li>
@@ -78,6 +214,18 @@
                 <li><a href="/permit-drawings/washington.html">Washington</a></li>
               </ul>
               <p>Every state, city and county reviews plans a little differently. We check the local code version and amendments before we draw.</p>
+            </section>
+
+            <section id="questions" aria-labelledby="questions-h">
+              <h2 id="questions-h">Questions people ask</h2>
+              <h3>What drawings are required for a building permit?</h3>
+              <p>It depends on the project and the city. A home addition usually needs a site plan, floor plans, elevations, sections and structural details. A store or restaurant build-out usually adds mechanical, electrical and plumbing sheets, and often fire alarm or sprinkler plans.</p>
+              <h3>Can I draw my own plans for a permit?</h3>
+              <p>Some cities let homeowners draw simple home projects. Commercial work, and changes to a building's structure or its mechanical, electrical or plumbing systems, usually need drawings stamped by a licensed professional. Ask your building department first, and see <a href="/guides/fiverr-stamp-vs-licensed-engineer.html">Can you use a Fiverr stamp for permit drawings?</a></p>
+              <h3>Do permit drawings need a stamp?</h3>
+              <p>Often. Many cities require an engineer's seal on structural and MEP sheets for commercial work, and some ask for one on homes. Every ts9designs price includes the stamps your project needs.</p>
+              <h3>Are permit drawings the same as construction drawings?</h3>
+              <p>Not quite. Permit drawings show what the city needs to approve the work. Construction drawings add the detail a builder works from.</p>
             </section>
 
             <section class="lg-ask" id="need-a-price" aria-labelledby="need-a-price-h">
